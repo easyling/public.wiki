@@ -1,5 +1,6 @@
 [Easyling in a nutshell](easyling-intro)
-[Getting Started Wtih Easyling](Getting-started)
+
+[Getting Started Wihh Easyling](Getting-started)
 
 # Easyling 3-phase workflow #
 
