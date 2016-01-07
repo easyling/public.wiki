@@ -1,4 +1,5 @@
 [Easyling in a nutshell](easyling-intro)
+[Getting Started Wtih Easyling](Getting-started)
 
 # Easyling 3-phase workflow #
 
@@ -24,5 +25,4 @@
 
 [How to improve SEO with the use of the hreflang appendage](hreflang)
 
-
-[on https/SSL Certificates](ssl)
+[On HTTPS/SSL Certificates](ssl)
