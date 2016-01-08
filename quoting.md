@@ -244,7 +244,7 @@ If identified and deemed translation invariant, you can use ignore classes to ig
 
 Screenshot:
 
-![Ignore classes in Advanced Settings](/easyling/public/wikis/img/dashboard-ignore-classes.png)
+[[https://github.com/easyling/public/wiki/img/dashboard-ignore-classes.png|alt=Ignore classes in Advanced Settings]
 
 
 ### Dynamic content (forms), Marketo/Hubstpot (linked projects)
