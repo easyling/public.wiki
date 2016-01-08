@@ -10,6 +10,7 @@ If you see other than ‘**Error: 0**’ in your notification mail, the XLIFF fi
 - Open the log file and check the error message(s)  
 - Do the necessary corrections in your XLIFF (see ‘Troubleshooting’)  
 - Save & upload the corrected XLIFF  
+  
 In more serious cases the import might fail.
 
 ### Troubleshooting   
