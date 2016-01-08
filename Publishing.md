@@ -34,17 +34,7 @@ If caches are being used on the project, care must be taken to maintain them so 
 
 Aside from displaying the status of the caches and which cache is being served at the moment of the query, the dialog that appears also allows deleting the cache for a single page instead of a the entire project. This is useful if you change translations on a single page and want it to be displayed without affecting the rest of the site.
 
-Checking the cache status for individual pages from the Pages List:
+Checking the cache status for individual pages from the Pages List:  
 
-![Cache Status](/easyling/public/wikis/img/dashboard-cache-status.png)
+[[https://github.com/easyling/public/wiki/img/dashboard-cache-status.png|alt=Cache Status]]
 
-
-### Scheduled crawls
-
-Easyling can crawl the project domain regularly, without user intervention, extracting new content, applying translation memories or machine translation, packaging content, and preparing XLIFF exports. This is particularly useful for fast-moving sites where content arrives quickly and time spent untranslated needs to be minimized (possibly at the expense of real-time human oversight).
-To set a scheduled crawl, the user needs only to choose a frequency from the dropdown on the Content screen (where regular scans are started). At every rollover of the desired period, Easyling will initiate a new scan of the site, and if new content is found, an email alert is sent to anyone subscribed to project change events in the Sharing Settings. Additionally, Automatic Pre-Translation is triggered, if configured.
-
-### Automatic pre-translation
-
-Easyling can automatically pre-translate incoming content without user intervention or oversight, feeding its translation engine from saved translations (from an Easyling Translation Memory) above a certain confidence level or using configured machine translation engines (Google Translate, Bing Translate, iTranslate4EU, and GeoFluent, currently).
-If new content is encountered, and at least one source is configured, a user-configurable timer starts counting down. Content is collected during this timer, and once zero is reached, translation begins from the configured sources. Any content that cannot be translated with the assigned sources (no matches of the desired confidence are found in the TM or the MT-engine returns no translation) is packaged into an auto-generated Work Package and exported into an XLIFF file (being pushed directly to XTM, if an integration is configured). The resulting export can then be translated in any external system and imported back normally.
