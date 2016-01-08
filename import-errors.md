@@ -25,7 +25,7 @@ In more serious cases the import might fail.
 
 3) Search for this key in the **XLIFF file** by pasting it into the ‘Find’ field. Only 1 translation unit will match.  
   
-[[https://github.com/easyling/public/wiki/img/find.jpg|alt=Find TM-key]]   
+[[https://github.com/easyling/public/wiki/img/find_ID.jpg|alt=Find TM-key]]   
 
 4) Compare the tags in the source and target languages, and fix the mismatch by editing the **target text**.  
 (You can also use an online text comparison tool for this task: copy-paste `<source>  …  </source> `in one pane and `<target> … </target>` in the other one.)  
@@ -52,7 +52,7 @@ Practically this means that there is an extra space before the starting `<target
 
 3) Search for this key in the **XLIFF file** by pasting it into the ‘Find’ field. Only 1 translation unit will match.  
   
-[[https://github.com/easyling/public/wiki/img/find.jpg|alt=Find TM-key]]  
+[[https://github.com/easyling/public/wiki/img/find_ID.jpg|alt=Find TM-key]]  
 
 4) Delete the extra space around the tags  
 5) Save the corrected XLIFF file and upload again. It should give no error message now.  
