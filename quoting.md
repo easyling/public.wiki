@@ -42,7 +42,7 @@ It is only advised to start an unlimited Discovery when you have thorough inform
 Starting a discovery with a page limit of a 1000 will give you security while  . In case something goes wrong, you'll still have a very good idea about what's going on and with that information, you can re-configure the project accordingly.
 
 Screenshot of the Discovery panel set to a page limit of 100:
-![Discovery panel limit](/easyling/public/wikis/img/dashboard-discovery-limit.png)
+[[https://github.com/easyling/public/wiki/img/dashboard-discovery-limit.png|alt=Discovery panel limit]
 
 
 ### Using a sitemap for Discovery:
@@ -74,7 +74,7 @@ Read more about Basic Authentication:
 
 An example Basic Authentication dialog:
 
-![Basic Authentication example](/easyling/public/wikis/img/basic-authentication.png)
+[[https://github.com/easyling/public/wiki/img/basic-authentication.png|alt=Basic Authentication example]
 
 
 #### Cookie extraction
