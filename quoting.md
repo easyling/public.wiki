@@ -42,7 +42,7 @@ It is only advised to start an unlimited Discovery when you have thorough inform
 Starting a discovery with a page limit of a 1000 will give you security while  . In case something goes wrong, you'll still have a very good idea about what's going on and with that information, you can re-configure the project accordingly.
 
 Screenshot of the Discovery panel set to a page limit of 100:
-[[https://github.com/easyling/public/wiki/img/dashboard-discovery-limit.png|alt=Discovery panel limit]
+[[https://github.com/easyling/public/wiki/img/dashboard-discovery-limit.png|alt=Discovery panel limit]]
 
 
 ### Using a sitemap for Discovery:
@@ -74,7 +74,7 @@ Read more about Basic Authentication:
 
 An example Basic Authentication dialog:
 
-[[https://github.com/easyling/public/wiki/img/basic-authentication.png|alt=Basic Authentication example]
+[[https://github.com/easyling/public/wiki/img/basic-authentication.png|alt=Basic Authentication example]]
 
 
 #### Cookie extraction
@@ -244,7 +244,7 @@ If identified and deemed translation invariant, you can use ignore classes to ig
 
 Screenshot:
 
-[[https://github.com/easyling/public/wiki/img/dashboard-ignore-classes.png|alt=Ignore classes in Advanced Settings]
+[[https://github.com/easyling/public/wiki/img/dashboard-ignore-classes.png|alt=Ignore classes in Advanced Settings]]
 
 
 ### Dynamic content (forms), Marketo/Hubstpot (linked projects)
