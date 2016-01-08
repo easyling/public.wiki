@@ -22,7 +22,7 @@ Read more about .srx:
 
 Screenshot of the dialog:
 
-![Add Project dialog](/easyling/public/wikis/img/add-project.png)
+[[https://github.com/easyling/public/wiki/img/add-project.png|alt=Add Project dialog]]
 
 # Discovery:
 
