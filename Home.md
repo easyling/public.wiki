@@ -1,6 +1,6 @@
 [Easyling in a nutshell](easyling-intro)
 
-[Getting Started Wihh Easyling](Getting-started)
+[Getting Started Wih Easyling](Getting-started)
 
 # Easyling 3-phase workflow #
 
@@ -14,6 +14,7 @@
 
 [Update cycles, best practices](update-cycles)
 
+
 # FAQ #
 
 [White label - how to serve Easyling under your own brand name](whitelabel)
@@ -21,6 +22,8 @@
 [Contacting Easyling Support](contact-support)
 
 [Why XLIFF imports fail](failing-imports)
+
+[How to fix XLIFF import errors](import errors)
 
 [How to turn LTR websites into RTL](rtl)
 
