@@ -2,7 +2,7 @@
 
 [Getting Started With Easyling](Getting-started)  
   
-- [Creating a project](Creating-a-project)  
+- [Creating a project](Getting-started#creating-a-project)  
   
 - [Discovering the site](Discovery)  
   
