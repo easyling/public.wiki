@@ -22,3 +22,27 @@ You can also use **Advanced options** to refine discovery, to make it as cost-ef
 - **Provide custom SRX file** - easyling uses its own language-specific segmentation rules, but you also have the option to use your preferred rules, by uploading your own [.SRX file](https://en.wikipedia.org/wiki/Segmentation_Rules_eXchange). Please note that segmentation rules can't be modified once the project is created.  
   
 [[https://github.com/easyling/public/wiki/img/add_advanced.jpg|alt=Advanced options]]  
+  
+###Discovery###
+You can run Discovery of the site automatically when you create the project, or at any later time manually from the Dashboard. 
+
+[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]  
+  
+The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as **Discovered**, and the ones that returned an error message (most commonly *redirection* and *page not found*) are marked **Unvisited** in the list.  
+Although this process doesn't extract content, it provides a perliminary wordcount an a repetition rate as well. It has a cost of 1EUR per thousand pages.  
+  
+Once the discivery is ready, you receive an e-mail notification, and the statistics will show up on the Discovery page. Based on this you can give a rough estimation for the website translation cost - both in time and money.  
+  
+Discovery also collects ***resources*** from the website, like images, downloadable files, etc. You can find them under Discovery > Resources. You have the option to replace them with the localised version for every language.  
+Please note that the translation/localisation of these resources is not done by easyling.
+
+You can then remove or add pages to be translated, and run another discovery of the site with these restrictions, or you can proceed to the next step, to extract content for translation.
+ 
+###Scanning###
+Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand words. Onec again, you will receive an e-mail notification once ontent extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
+
+[[https://github.com/easyling/public/wiki/img/scan.jpg|alt=Scanning]]  
+ 
+  
+###Translation###
+Once content is extracted, you can start translating the website. You can use the online editor interface, or you can export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools. Once translation is ready, you can review and check the layout on the online editor interface, and make the necessary correction.
