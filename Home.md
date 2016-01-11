@@ -4,9 +4,9 @@
   
 - [Creating a project](Getting-started#creating-a-project)  
   
-- [Discovering the site](Discovery)  
+- [Discovering the site](Getting-started#Discovery)  
   
-- [Extracting content for translation](Scanning)
+- [Extracting content for translation](Getting-started#Scanning)
 
 # Easyling 3-phase workflow #
 
