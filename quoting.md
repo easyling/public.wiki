@@ -24,7 +24,19 @@ Screenshot of the dialog:
 
 [[https://github.com/easyling/public/wiki/img/add-project.png|alt=Add Project dialog]]
 
-# Discovery:
+# Discovery:  
+  
+You can run Discovery of the site automatically when you create the project, or at any later time manually from the Dashboard. 
+
+[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]  
+  
+During the first discovery you can specify a discovery page limit, but you can also run unlimited discovery. By default this limit is set to 100, because it would give you a good overview of the website, and also a comfortable protection should anything go wrong with the website. Unlimited discovery is not recommended, unless you have a very thorough information on the site.
+  
+[[https://github.com/easyling/public/wiki/img/discovery_limit.jpg|alt=Discovery limit]]  
+  
+Once the discivery is ready, you receive an e-mail notification, and the statistics will show up on the Discovery page. Based on this you can give a rough estimation for the website translation cost - both in time and money.  
+  
+[[https://github.com/easyling/public/wiki/img/discovery_statistics.jpg|alt=Discovery statistics]]  
 
 ### Statistics, fuzzy matches:
 
