@@ -1,6 +1,12 @@
 [Easyling in a nutshell](easyling-intro)
 
-[Getting Started With Easyling](Getting-started)
+[Getting Started With Easyling](Getting-started)  
+  
+- [Creating a project](Creating-a-project)  
+  
+- [Discovering the site](Discovery)  
+  
+- [Extracting content for translation](Scanning)
 
 # Easyling 3-phase workflow #
 
