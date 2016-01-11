@@ -2,11 +2,11 @@
 
 [Getting Started With Easyling](Getting-started)  
   
-- [Creating a project](Getting-started#creating-a-project)  
+- [[Creating a project|Getting-started#creating-a-project]]  
   
 - [[Discovering the site|Getting-started#discovery]]  
   
-- [Extracting content for translation](https://github.com/easyling/public/wiki/Getting-started#scanning)
+- [[Extracting content for translation|Getting-started#scanning]]
 
 # Easyling 3-phase workflow #
 
