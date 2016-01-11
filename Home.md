@@ -4,7 +4,7 @@
   
 - [Creating a project](Getting-started#creating-a-project)  
   
-- [Discovering the site](https://github.com/easyling/public/wiki/Getting-started#discovery)  
+- [[Discovering the site|Getting-started#discovery]]  
   
 - [Extracting content for translation](Getting-started#scanning)
 
