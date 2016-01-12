@@ -7,7 +7,7 @@
 
    - [[Translation|Getting-started#translation]]
 
-+ [[Basic concepts|Getting-started#terminology]]
++ [[Basic concepts|Getting-started#Basic-concepts]]
 
 ##Getting started##
 To use easyling, first you need to register and set up an account for the service: [https://app.easyling.com](https://app.easyling.com). You can register with your e-mail address or with an external account (XTM, Google or Yahoo), free of charge. A free one-month trial is also available, with access to all features, and a budget of 10 EUR.  
@@ -67,7 +67,7 @@ Scanning is practically extracting content from the website for translation. You
 ###Translation###
 Once content is extracted, you can start translating the website. You can use the online editor interface, or you can export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools. Once translation is ready, you can review and check the layout on the online editor interface, and make the necessary correction.  
   
-###Terminology###
+###Basic concepts###
   
 | Term | Definition|  
 |:-----|--------|  
