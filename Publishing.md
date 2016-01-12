@@ -1,6 +1,6 @@
 + [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
-  * [[Serving domain name|Publishing#serving-domain-mode]
-  * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]
+  * [[Serving domain name|Publishing#serving-domain-mode]]
+  * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]]
 + [[Language selector|Publishing#language-selector]]
 + [[Cache maintenance|Publishing#cache-maintenance]]
 
