@@ -11,30 +11,30 @@
       * [[Custom SRX file|quoting#provide-custom-srx-file]]  
   
 
-- [[Discovery|quoting#discovery]]
-  + [[Statistics|quoting#statistics-fuzzy-matches]]  
-  + [[Unlimited discovery|quoting#unlimited-discovery]]
-  + [[Using sitemap for Discovery|quoting#using-a-sitemap-for-discovery]]
-  + [[Using URL list when running Discovery|quoting#using-a-url-list-when-running-discovery]]
-  + [[Password/login|quoting#passwordlogin-basic-auth-curlcookies]]
-     * [[Basic Authintetication|quoting#basic-authentication]]
-     * [[Cookie extraction|quoting#cookie-extraction]]
-  + [[e-commerce websites and regular expressions|quoting#e-commerce-websites-and-regular-expressions]]
-     * [[Group pages, ignore query parameters|quoting#group-pages-ignore-query-parameters]]
-     * [[payment gateways|quoting#payment-gateways]]
-  + [[Proxy modes|quoting#proxy-modes---x-p-live]]
-     * [[X-proxy|quoting#x-proxy-testing-js-bugs-js-fix-domains--cors]]
-     * [[Preview-proxy|quoting#preview-proxy-p]]
-     * [[CORS|quoting#cors]]
-  + [[JSON path / XPath translation|quoting#json-path--xpath-translation]]
-     * [[XPath translation|quoting#xpath-translation]]
-     * [[JSON Path translation|quoting#json-path-translation]]
-  + [[Exclusions|quoting#exclusions-path-page-class-id-translateno]]
-     * [[HTML 5 translate="no"|quoting#html-5-translateno-attribute]]
-     * [[Path Exclusions|quoting#path-exclusions]]
-     * [[Ignore classes|quoting#ignore-classes]]
-  + [[Dynamic content|quoting#dynamic-content-forms-marketohubstpot-linked-projects]]
-  + [[Forums, e-commerce|quoting#forums-e-commerce-importance-based-translation]]
+- [Discovery](quoting)
+  + [Statistics](quoting)  
+  + [Unlimited discovery](quoting)
+  + [Using sitemap for Discovery](quoting)
+  + [Using URL list when running Discovery](quoting)
+  + [Password/login](quoting)
+     * [Basic Authintetication](quoting)
+     * [Cookie extraction](quoting)
+  + [e-commerce websites and regular expressions](quoting)
+     * [Group pages, ignore query parameters](quoting)
+     * [Payment gateways](quoting)
+  + [Proxy modes](quoting)
+     * [X-proxy](quoting)
+     * [Preview-proxy](quoting)
+     * [CORS](quoting)
+  + [JSON path / XPath translation](quoting)
+     * [XPath translation](quoting)
+     * [JSON Path translation](quoting)
+  + [Exclusions](quoting)
+     * [HTML 5 translate="no"](quoting)
+     * [Path Exclusions](quoting)
+     * [Ignore classes](quoting)
+  + [Dynamic content](quoting)
+  + [Forums, e-commerce](quoting)
 
 ###[Section 2: Scanning, initial translation](ingesting)  
 + [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
