@@ -56,7 +56,7 @@
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
-[Section 3: Publishing, maintenance](maintenance)
+[Section 3: Publishing, maintenance](Publishing)
 
 # Easyling 3-phase workflow #
 
