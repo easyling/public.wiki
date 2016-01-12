@@ -12,7 +12,9 @@ Right after registration you can start using the service. When you log in for th
 This opens the **Add project** dialog box, where you can enter the URL of the website you would like to translate, and also select the website language; this sets the source language of the translation project.  
   
    
-[[https://github.com/easyling/public/wiki/img/add.jpg|alt=Add project]]  
+| Add project |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/add.jpg|alt=Add project]]|  
   
 The **Start discovering automatically** option is selected by default. ***Discovery*** is the preliminary assessment of the website, without storing the website content. This process starts from the URL you specified, scans all the pages, follows all links, and returns the URL list of the visited pages, together with the wordcount and repetition rates. As Discovers costs 1EUR per thousand pages, you may want to disable automatic discovery. You can run discovery manually at any later time. You can disable automatic discovery by removing the check mark.  
 You can also select **Process pages in source language only** to restrict discovery. Before using this option for the first time, you have to set up the Google Translate API by clicking on the link here. Please note that Google Translate API is available only as a paid service, and you need your own account.  
@@ -23,12 +25,16 @@ You can also use **Advanced options** to refine discovery, to make it as cost-ef
 - **Ignore these paths** - here you can exclude pages that you don't want to be assessed, like blog, forum and news entries. These are typical examples of pages where an enormous amount of unrelevant or outdated information can accumulate as years pass. Any page excluded here, upon project creation, can later be included in the project, if needed.   
 - **Provide custom SRX file** - easyling uses its own language-specific segmentation rules, but you also have the option to use your preferred rules, by uploading your own [.SRX file](https://en.wikipedia.org/wiki/Segmentation_Rules_eXchange). Please note that segmentation rules can't be modified once the project is created.  
   
-[[https://github.com/easyling/public/wiki/img/add_advanced.jpg|alt=Advanced options]]  
+| Advanced options |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/add_advanced.jpg|alt=Advanced options]]|  
   
 ###Discovery###
 You can run Discovery of the site automatically when you create the project, or at any later time manually from the Dashboard. 
 
-[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]  
+| Run discovery |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]|  
   
 The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as **Discovered**, and the ones that returned an error message (most commonly *redirection* and *page not found*) are marked **Unvisited** in the list.  
 Although this process doesn't extract content, it provides a perliminary wordcount an a repetition rate as well. It has a cost of 1EUR per thousand pages.  
@@ -43,7 +49,9 @@ You can then remove or add pages to be translated, and run another discovery of 
 ###Scanning###
 Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand words. Onec again, you will receive an e-mail notification once ontent extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
 
-[[https://github.com/easyling/public/wiki/img/scan.jpg|alt=Scanning]]  
+| Scanning |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/scan.jpg|alt=Scanning]]|  
  
   
 ###Translation###
