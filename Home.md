@@ -1,4 +1,4 @@
-.right[Easyling in a nutshell](easyling-intro)
+[Easyling in a nutshell](easyling-intro)
 
 [Getting Started With Easyling](Getting-started)  
  
