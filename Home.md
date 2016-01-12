@@ -42,7 +42,7 @@
   + [[Dynamic content|quoting#dynamic-content-forms-marketohubstpot-linked-projects]]
   + [[Forums, e-commerce|quoting#forums-e-commerce-importance-based-translation]]
 
-[Section 2: Scanning, initial translation](ingesting)  
+###[Section 2: Scanning, initial translation](ingesting)  
 + [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
 + [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
 + [[Entry level exclusion|ingesting#entry-level-exclusion]]
@@ -56,7 +56,7 @@
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
-[Section 3: Publishing, maintenance](Publishing)
+###[Section 3: Publishing, maintenance](Publishing)
 + [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
   * [[Serving domain name|Publishing#serving-domain-mode]]
   * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]]
