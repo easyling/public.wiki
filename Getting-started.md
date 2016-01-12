@@ -6,7 +6,7 @@ Right after registration you can start using the service. When you log in for th
  
 | Add project |
 |-------------|
-|[[https://github.com/easyling/public/wiki/img/create.jpg|alt=Create]]|  
+|[[https://github.com/easyling/public/wiki/img/create.jpg|alt=Create|thumb]]|  
  
 ###Creating a project###
 This opens the **Add project** dialog box, where you can enter the URL of the website you would like to translate, and also select the website language; this sets the source language of the translation project.  
