@@ -1,3 +1,16 @@
++ [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
++ [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
++ [[Entry level exclusion|ingesting#entry-level-exclusion]]
++ [[Page freeze and Dictionary Freeze|ingesting#page-freeze-and-dictionary-freeze]]
++ [[XLIFF export + work packages|ingesting#xliff-export--work-packages]]
++ [[XLIFF import + log|ingesting#xliff-import--log]]
++ [[Translation workflow integration|ingesting#translation-workflow-integration-client-approval-proofreading]]
+   * [[Roles|ingesting#roles]]
+   * [[Client approval|ingesting#client-approval]]
++ [[Translation memory|ingesting#translation-memory-populate-and-confirm]]
++ [[Pre-translation|ingesting#pre-translation-with-a-tm]]
++ [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
+
 ### Scan vs Discovery vs Preview (real-time ingestion)
 
 Discovery does not extract or store content. It is used for merely statistical purposes - such as providing a word count, or mapping a site's URL structure.
