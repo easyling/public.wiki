@@ -5,6 +5,8 @@
   
    - [[Extracting content for translation|Getting-started#scanning]]  
 
+   - [[Translation|Getting-started#translation]]
+
 + [[Basic terminology|Getting-started#terminology]]
 
 ##Getting started##
