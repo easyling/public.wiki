@@ -4,7 +4,7 @@
       * [[Custom SRX file|quoting#provide-custom-srx-file]]  
   
 
-- [[Discovery|quoting#discoveryy]]
+- [[Discovery|quoting#discovery]]
   + [[Statistics|quoting#statistics-fuzzy-matches]]  
   + [[Unlimited discovery|quoting#unlimited-discovery]]
   + [[Using sitemap for Discovery|quoting#using-a-sitemap-for-discovery]]
