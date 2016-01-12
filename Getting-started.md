@@ -1,4 +1,9 @@
 ##Getting started##
+- [[Creating a project|Getting-started#creating-a-project]]  
+  
+- [[Discovering the site|Getting-started#discovery]]  
+  
+- [[Extracting content for translation|Getting-started#scanning]]  
 
 To use easyling, first you need to register and set up an account for the service: [https://app.easyling.com](https://app.easyling.com). You can register with your e-mail address or with an external account (XTM, Google or Yahoo), free of charge. A free one-month trial is also available, with access to all features, and a budget of 10 EUR.  
 
