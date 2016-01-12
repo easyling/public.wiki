@@ -4,7 +4,9 @@ To use easyling, first you need to register and set up an account for the servic
 
 Right after registration you can start using the service. When you log in for the first time, you can select if you are a Website owner, a Freelance translator or a Language Service Provider. The actual work starts with creating your firts project. To do this, please click on **Create new project** and choose **Add project** from the drop-down menu. 
  
-[[https://github.com/easyling/public/wiki/img/create.jpg|thumb|alt=Create]]  
+| Add project |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/create.jpg|alt=Create]]|  
  
 ###Creating a project###
 This opens the **Add project** dialog box, where you can enter the URL of the website you would like to translate, and also select the website language; this sets the source language of the translation project.  
