@@ -57,6 +57,11 @@
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
 [Section 3: Publishing, maintenance](Publishing)
++ [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
+  * [[Serving domain name|Publishing#serving-domain-mode]
+  * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]
++ [[Language selector|Publishing#language-selector]]
++ [[Cache maintenance|Publishing#cache-maintenance]]
 
 # Easyling 3-phase workflow #
 
