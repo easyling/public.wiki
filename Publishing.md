@@ -1,3 +1,9 @@
++ [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
+  * [[Serving domain name|Publishing#serving-domain-mode]
+  * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]
++ [[Language selector|Publishing#language-selector]]
++ [[Cache maintenance|Publishing#cache-maintenance]]
+
 ### Publishing, Domain names (CNAME)
 
 The publishing interface has two options to make the site available to the web at large: serving domain mode and subdirectory publishing mode.
@@ -37,4 +43,3 @@ Aside from displaying the status of the caches and which cache is being served a
 Checking the cache status for individual pages from the Pages List:  
 
 [[https://github.com/easyling/public/wiki/img/dashboard-cache-status.png|alt=Cache Status]]
-
