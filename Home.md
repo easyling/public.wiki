@@ -10,7 +10,7 @@
 
 # Easyling 3-phase workflow #
 
-[Section 1: Quoting, setting up projects](quoting)  
+###[Section 1: Quoting, setting up projects](quoting)  
 - [[Project creation|quoting#project-creation]]
   + [[Advanced options|quoting#advanced-options-in-the-add-project-dialog]]  
       * [[Exclusion and inclusion rules|quoting#exclusion-and-inclusions-rules-on-project-creation]]  
