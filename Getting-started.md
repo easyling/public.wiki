@@ -7,12 +7,12 @@
 
    - [[Translation|Getting-started#translation]]
 
-+ [[Basic terminology|Getting-started#terminology]]
++ [[Basic concepts|Getting-started#terminology]]
 
 ##Getting started##
 To use easyling, first you need to register and set up an account for the service: [https://app.easyling.com](https://app.easyling.com). You can register with your e-mail address or with an external account (XTM, Google or Yahoo), free of charge. A free one-month trial is also available, with access to all features, and a budget of 10 EUR.  
 
-Right after registration you can start using the service. When you log in for the first time, you can select if you are a Website owner, a Freelance translator or a Language Service Provider. The actual work starts with creating your firts project. To do this, please click on **Create new project** and choose **Add project** from the drop-down menu. 
+Right after registration you can start using the service. When you log in for the first time, you can select if you are a Website owner, a Freelance translator or a Language Service Provider. The actual work starts with creating your first project. To do this, please click on **Create new project** and choose **Add project** from the drop-down menu. 
  
 | Add project |
 |-------------|
@@ -65,4 +65,15 @@ Scanning is practically extracting content from the website for translation. You
  
   
 ###Translation###
-Once content is extracted, you can start translating the website. You can use the online editor interface, or you can export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools. Once translation is ready, you can review and check the layout on the online editor interface, and make the necessary correction.
+Once content is extracted, you can start translating the website. You can use the online editor interface, or you can export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools. Once translation is ready, you can review and check the layout on the online editor interface, and make the necessary correction.  
+  
+###Terminology###
+  
+| Term | Definition|  
+|:-----|--------|  
+| Scan | Extracting contet from the website for translation |  
+| Discovery|Checking the website for translatable content|  
+| Resource | Binary content found on the website (images, PDFs, CSS and JS files, etc.) |  
+| Workbench | The online editing view of easyling |  
+| List view | The main view of the Workbench; a simple editor for online translation|  
+| Highlight view | The secondary view mode of workbench, allowing for in-context editing | 
