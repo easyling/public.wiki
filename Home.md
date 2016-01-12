@@ -1,13 +1,7 @@
 [Easyling in a nutshell](easyling-intro)
 
 [Getting Started With Easyling](Getting-started)  
-  
-- [[Creating a project|Getting-started]]  
-  
-- [[Discovering the site|Getting-started]]  
-  
-- [[Extracting content for translation|Getting-started]]
-
+ 
 # Easyling 3-phase workflow #
 
 ###[Section 1: Quoting, setting up projects](quoting)  
