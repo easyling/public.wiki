@@ -17,10 +17,10 @@ In order to generate a CSR for you, you'll need to provide a few pieces of data 
 	1. name: Name of your branded product
 	2. greeter: Person signing the greeting emails for new users
 	3. team: Team name 
-	4. greeterSenderAddress: Email address of the person sending the greeting emails
-	5. greeterSenderName: Name of the person sending the greeting emails
-	6. noreplyAddress: Email address used for automated emails
-	7. noreplyName: Display name used for automated emails
-	8. quoteAndWordCountSigner: Person signing the quote and word count emails
+	4. greeter address: Email address of the person sending the greeting emails
+	5. greeter display name: Name of the person sending the greeting emails
+	6. noreply address: Email address used for automated emails
+	7. noreply name: Display name used for automated emails
+	8. quote and wordcount signer: Person signing the quote and word count emails
 
 Once all six main points are settled, and we have the logos and the SSL certificate with us, we'll set up the white label version for you, and you'll be ready to start cracking your target market wide open.
