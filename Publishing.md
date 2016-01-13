@@ -20,6 +20,9 @@ You can set the subdomain and domain where the translated site will appear.
 
 After all the settings have been entered into the DNS records, there is short time while the changes propagate and are replicated across the world. This can vary wildly with the DNS and hosting providers, taking anywhere between one and twenty-four hours. It is recommended to wait out the twenty-four hours, as Easyling will not be able to save the published domain until all checks are passed.
 
+Additionally, if the original site was HTTPS, or the translated sites will be served over a secure channel, an appropriate certificate and its associated key will also be needed. Ideally, this would be a wildcard certificate (one certificate for all subdomain), but Extended Validation certificates can also be used, though they require more setup work.    
+If needed, the Easyling support team can provide the Certificate Signing Requests needed to generate these certificates.
+
 #### Subdirectory publishing mode
 
 The alternative to subdomain-based publishing is to publish the site to retain your own domain, and publish the site as a subdirectory of the existing domain, i.e. the translated pages will be available on separate paths under your own domain.
