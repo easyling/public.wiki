@@ -51,8 +51,8 @@ Although this process doesn't extract content, it provides a preliminary wordcou
   
 Once the discovery is ready, you receive an e-mail notification, and the statistics is updated on the Discovery page. Based on the results you can give a rough estimation for the website translation cost - both in time and money.  
   
-Discovery also collects ***resources*** from the website, like images, downloadable files, etc. You can find them under Discovery > Resources. You have the option to replace them with the localised version for every language.  
-Please note that the translation/localisation of these resources is not done by easyling, which means that the **content** of these resources is not extracted for translation. You have the option to fully replace these resources with the localised version, and you can also replace external links.
+Discovery also collects ***resources*** from the website, like images, downloadable files, etc. You can find them under Discovery > Resources.  
+Please note that the translation/localisation of these resources is not done by easyling, which means that the **content** of these resources is not extracted for translation. You have the option to replace them with the localised version for every language, and you can also replace external links.
 
 You can then remove or add pages to be translated, and run another discovery of the site with the new restricted or broadened options, or you can proceed to the next step, to extract content for translation.
  
