@@ -27,12 +27,12 @@ This opens the **Add project** dialog box, where you can enter the URL of the we
 |[[https://github.com/easyling/public/wiki/img/add.jpg|alt=Add project]]|  
   
 The **Start discovering automatically** option is selected by default. ***Discovery*** is the preliminary assessment of the website, without storing the website content. This process starts from the URL you specified, scans all the pages, follows all links, and returns the URL list of the visited pages, together with the wordcount and repetition rates. As Discovers costs 1EUR per thousand pages, you may want to disable automatic discovery. You can run discovery manually at any later time. You can disable automatic discovery by removing the check mark.  
-You can also select **Process pages in source language only** to restrict discovery. Before using this option for the first time, you have to set up the Google Translate API by clicking on the link here. Please note that Google Translate API is available only as a paid service, and you need your own account.  
+You can also select **Process pages in source language only** to restrict translatable pages; this feature is particularly useful for websites where content in different languages is mixed, without clear language distinction in the URL. Before using this option for the first time, you have to set up the Google Translate API by clicking on the link here. Please note that Google Translate API is available only as a paid service, and you need your own account.  
 
-You can also use **Advanced options** to refine discovery, to make it as cost-effective as possible. These include:  
+You can also use **Advanced options** to refine discovery. These include:  
 - **Check if the domain redirects to another domain**.  
-- **Include pages only starting with** - here you can limit discovery to a specic set of pages, like company  or contact information, services, products, etc. You can remove or add pages at any later stage, and you can remove this restricition as well.  
-- **Ignore these paths** - here you can exclude pages that you don't want to be assessed, like blog, forum and news entries. These are typical examples of pages where an enormous amount of unrelevant or outdated information can accumulate as years pass. Any page excluded here, upon project creation, can later be included in the project, if needed.   
+- **Include pages only starting with** - here you can limit discovery to a specific set of pages, like company  or contact information, services, products, etc. You can remove or add pages at any later stage, and you can remove this restriction as well.  
+- **Ignore these paths** - here you can exclude pages that you don't want to be assessed, like blog, forum and news entries. These are typical examples of pages where an enormous amount of irrelevant or outdated information can accumulate as years pass. Any page excluded here, upon project creation, can later be included in the project, if needed.   
 - **Provide custom SRX file** - easyling uses its own language-specific segmentation rules, but you also have the option to use your preferred rules, by uploading your own [.SRX file](https://en.wikipedia.org/wiki/Segmentation_Rules_eXchange). Please note that segmentation rules can't be modified once the project is created.  
   
 | Advanced options |
@@ -47,17 +47,17 @@ You can run Discovery of the site automatically when you create the project, or 
 |[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]|  
   
 The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as **Discovered**, and the ones that returned an error message (most commonly *redirection* and *page not found*) are marked **Unvisited** in the list.  
-Although this process doesn't extract content, it provides a perliminary wordcount an a repetition rate as well. It has a cost of 1EUR per thousand pages.  
+Although this process doesn't extract content, it provides a preliminary wordcount and a repetition rate as well. It has a cost of 1EUR per thousand pages.  
   
-Once the discivery is ready, you receive an e-mail notification, and the statistics will show up on the Discovery page. Based on this you can give a rough estimation for the website translation cost - both in time and money.  
+Once the discovery is ready, you receive an e-mail notification, and the statistics is updated on the Discovery page. Based on the results you can give a rough estimation for the website translation cost - both in time and money.  
   
 Discovery also collects ***resources*** from the website, like images, downloadable files, etc. You can find them under Discovery > Resources. You have the option to replace them with the localised version for every language.  
-Please note that the translation/localisation of these resources is not done by easyling.
+Please note that the translation/localisation of these resources is not done by easyling, which means that the **content** of these resources is not extracted for translation. You have the option to fully replace these resources with the localised version, and you can also replace external links.
 
-You can then remove or add pages to be translated, and run another discovery of the site with these restrictions, or you can proceed to the next step, to extract content for translation.
+You can then remove or add pages to be translated, and run another discovery of the site with the new restricted or broadened options, or you can proceed to the next step, to extract content for translation.
  
 ###Scanning###
-Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand words. Onec again, you will receive an e-mail notification once ontent extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
+Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
 
 | Scanning |
 |-------------|
@@ -65,13 +65,18 @@ Scanning is practically extracting content from the website for translation. You
  
   
 ###Translation###
-Once content is extracted, you can start translating the website. You can use the online editor interface, or you can export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools. Once translation is ready, you can review and check the layout on the online editor interface, and make the necessary correction.  
+Once content is extracted, you can start translating the website to the chosen language(s). You can add target languages to your project on the Dashboard, under Languages. You can use the online editor interface right from the dashboard, or you can also choose to export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools.  
+Once translation is ready, you can review and check the layout on the online editor interface in Highlight View, and make all the necessary correction.   
+  
+| Adding a target language|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/add_target_language.jpg|alt=Add target language]]|  
   
 ###Basic concepts###
   
 | Term | Definition|  
 |:-----|--------|  
-| Scan | Extracting contet from the website for translation |  
+| Scan | Extracting content from the website for translation |  
 | Discovery|Checking the website for translatable content|  
 | Resource | Binary content found on the website (images, PDFs, CSS and JS files, etc.) |  
 | Workbench | The online editing view of easyling |  
