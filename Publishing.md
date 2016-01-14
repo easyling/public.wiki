@@ -30,9 +30,9 @@ However, due to the way the proxy operates, this will require a specifically con
 
 ### Language selector
 
-Easyling offers two different language selectors out-of-the-box: a sidebar-based version and a dropdown version.
-The first variant attaches itself to the right or left side of the screen, scrolling with the view, and display a set of flags allowing the user to jump between different language versions.
-The second variant is a bit more complex and feature-rich, requiring a `div` element to be specified at setup, based on a CSS class. The dropdown will anchor onto this element, injecting its own contents. It then displays a dropdown of all the selected target languages, with each being configurable in its display name (the language name only, language *and* locale name, or a custom name that you can define).
+Easyling offers two different language selectors out-of-the-box: a sidebar-based version and a dropdown version.    
+The first variant attaches itself to the right or left side of the screen, scrolling with the view, and display a set of flags allowing the user to jump between different language versions.    
+The second variant is a bit more complex and feature-rich, requiring a `div` element (for example, `<div class="langselector-dropdown"></div>`) to be specified at setup, based on a CSS class (for the example, `langselector-dropdown`). The dropdown will anchor onto this element, injecting its own contents. It then displays a dropdown of all the selected target languages, with each being configurable in its display name (the language name only, language *and* locale name, or a custom name that you can define).
 Both language selectors require you to insert a single line into the original site's `head`, which takes care of displaying the selectors on every page.
 
 Although it's not strictly Easyling-based, there is a third option, implementing a language selector from scratch. While this requires development resources, it also allows practically infinite customization options regarding the look and feel of the widget. All that is required is a set of links, each pointing to a target language that you've already published; with the link pointing to the original site annotated with the `__ptNoRemap` class - otherwise, the proxy will relativize that link as well, and map it to the translated domain.
