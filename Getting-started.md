@@ -8,6 +8,10 @@
    - [[Translation|Getting-started#translation]]
 
 + [[Basic concepts|Getting-started#basic-concepts]]
+  
+| Workflow overview |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/workflow.jpg|alt=Workflow overview|thumb]]|  
 
 ##Getting started##
 To use easyling, first you need to register and set up an account for the service: [https://app.easyling.com](https://app.easyling.com). You can register with your e-mail address or with an external account (XTM, Google or Yahoo), free of charge. A free one-month trial is also available, with access to all features, and a budget of 10 EUR.  
@@ -65,12 +69,29 @@ Scanning is practically extracting content from the website for translation. You
  
   
 ###Translation###
-Once content is extracted, you can start translating the website to the chosen language(s). You can add target languages to your project on the Dashboard, under Languages. You can use the online editor interface right from the dashboard, or you can also choose to export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools.  
-Once translation is ready, you can review and check the layout on the online editor interface in Highlight View, and make all the necessary correction.   
+Once content is extracted, you can start translating the website to the chosen language(s). You can add target languages to your project on the Dashboard, under Languages.  
   
 | Adding a target language|
 |-------------|
 |[[https://github.com/easyling/public/wiki/img/add_target_language.jpg|alt=Add target language]]|  
+  
+You can use the online editor interface right from the dashboard, or you can also choose to export the bilingual file for translation in a CAT (Computer Aided Translation) tool. Easyling supports the standard XLIFF format, and also offers some pre-configured export options for the most commonly used CAT-tools.  
+  
+  
+| XLIFF export|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/export_bilingual.jpg|alt=XLIFF export]]|  
+
+Once translation is ready, you can import the translated XLIFF back to review and check the layout on the online editor interface in Highlight View, and make all the necessary correction. Your translated website is ready for publishing.  
+  
+###Maintenance  
+As content is regularely added to websites, website translation is a never-ending task. Maintenance is checking for new content on the website, extracting it for translation, and uploading the translated content. It is also possible to automate checks and content extractions: you can specify the frequency of the checks (daily, weekly, monthly), and if new content is added, easyling automatically extracts it and sends you an e-mail notification. 
+
+  
+| Scheduled scan|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/scheduledScan.jpg|alt=Scheduled scan]]|     
+  
   
 ###Basic concepts###
   
