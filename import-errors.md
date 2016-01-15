@@ -11,7 +11,10 @@ If you see other than ‘**Error: 0**’ in your notification mail, the XLIFF fi
 - Do the necessary corrections in your XLIFF (see ‘Troubleshooting’)  
 - Save & upload the corrected XLIFF  
   
-In more serious cases the import might fail.
+In very serious cases the import might fail completely, but this is very rare. These cases include: attemt to upload an XLIFF related to another project, XLIFF with target language that doesn't exist in the project, anc fully invalid XML in the file. In most cases the file is imported, only the faulty entries are ommitted.  
+  
+Please note that you need XLIFF files. Ideally, the export format of the CAT-tool should be the same as the import format, and as you import an XLIFF file for translation, the output shouls also be a standartd XLIFF file. However, some versions of Studio tend to create an **SDLXLIFF** file upon exporting the translation. In this case, simply use the "**Finalize**" batch task or open the document in the **Editor**, press **SHIFT+F12** and select the target file location. This will create the XLIFF file for you (instead of SDLXLIFF).  
+You might also need to disable segment info storage in Studio (***Options -> File Types -> XLIFF -> Settings -> 'Do not store segmentation information in the translated file'*** should be checked). This may require creating a new project.
 
 ### Troubleshooting   
 **Error**:  
@@ -68,3 +71,27 @@ Practically this means that there is an extra space before the starting `<target
 
 ###IMPORTANT!  
 **Most of these issues can be avoided if the QA parameters of your CAT tool are set up properly, and you run QA before exporting your XLIFF files. Please make sure to check your translation for tag consistency and extra spaces; these are critical errors in website translation that can spoil the code.**
+  
+**Error**:  
+***Illegal character***  
+  
+
+**Fixing**:  
+The reason for this error is usually a coding mismatch: all our XLIFF files are exported using the world-standard UTF-8 codepage. However, your CAT tool may save the file using another codepage, depending on the language, which may cause certain characters to appear as invalid.  
+  
+1) Open both the **XLIFF file** and the **error log** in a text editor  
+2) Select & copy the ***TM-key*** of the faulty entry, the part after ‘(trans-unit id="xxxxx)_tm:’ in parenthesis right after the error message  
+
+[[https://github.com/easyling/public/wiki/img/select_ID.jpg|alt=Select TM-key]]   
+
+3) Search for this key in the **XLIFF file** by pasting it into the ‘Find’ field. Only 1 translation unit will match.  
+  
+[[https://github.com/easyling/public/wiki/img/find_ID.jpg|alt=Find TM-key]]  
+
+4) Check if you see any strange characters, like squares or other meaningless characters.  
+  
+5) Go back to your CAT tool and change the export options to use UTF-8 encoding. (As UTF-8 is a universal standard, it should be available.)  
+  
+6) Re-export the XLIFF with UTF-8 encoding and upload it. It should give no error message now.  
+  
+ 

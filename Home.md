@@ -70,9 +70,7 @@
 
 [Contacting Easyling Support](contact-support)
 
-[Why XLIFF imports fail](failing-imports)
-
-[How to fix XLIFF import errors](import errors)
+[How to fix XLIFF import errors](import-errors)
 
 [How to turn LTR websites into RTL](rtl)
 
