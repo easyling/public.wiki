@@ -11,9 +11,9 @@ If you see other than ‘**Error: 0**’ in your notification mail, the XLIFF fi
 - Do the necessary corrections in your XLIFF (see ‘Troubleshooting’)  
 - Save & upload the corrected XLIFF  
   
-In very serious cases the import might fail completely, but this is very rare. These cases include: attemt to upload an XLIFF related to another project, XLIFF with target language that doesn't exist in the project, anc fully invalid XML in the file. In most cases the file is imported, only the faulty entries are ommitted.  
+In very serious cases the import might fail completely, but this is very rare. These cases include: attempt to upload an XLIFF related to another project, XLIFF with target language that doesn't exist in the project, and fully invalid XML in the file. In most cases the file is imported, only the faulty entries are omitted.  
   
-Please note that you need XLIFF files. Ideally, the export format of the CAT-tool should be the same as the import format, and as you import an XLIFF file for translation, the output shouls also be a standartd XLIFF file. However, some versions of Studio tend to create an **SDLXLIFF** file upon exporting the translation. In this case, simply use the "**Finalize**" batch task or open the document in the **Editor**, press **SHIFT+F12** and select the target file location. This will create the XLIFF file for you (instead of SDLXLIFF).  
+Please note that you need XLIFF files. Ideally, the export format of the CAT-tool should be the same as the import format, and as you import an XLIFF file for translation, the output should also be a standard XLIFF file. However, some versions of Studio tend to create an **SDLXLIFF** file upon exporting the translation. In this case, simply use the "**Finalize**" batch task or open the document in the **Editor**, press **SHIFT+F12** and select the target file location. This will create the XLIFF file for you (instead of SDLXLIFF).  
 You might also need to disable segment info storage in Studio (***Options -> File Types -> XLIFF -> Settings -> 'Do not store segmentation information in the translated file'*** should be checked). This may require creating a new project.
 
 ### Troubleshooting   
