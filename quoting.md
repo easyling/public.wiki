@@ -82,7 +82,7 @@ There's a reason to this - auto-propagation. With auto-propagation, Easyling is 
 ### Unlimited Discovery: 
 
 It is only advised to start an unlimited Discovery when you have thorough information on the structure of the site. Examination of the site in question before running a Discovery or a Scan is considered best practice. 
-Starting a discovery with a page limit of a 1000 will give you security while  . In case something goes wrong, you'll still have a very good idea about what's going on and with that information, you can re-configure the project accordingly.
+Starting a discovery with a page limit of a 1000 will give you security while still providing a good picture of the site's layout. In case something goes wrong, you'll still have a very good idea about what's going on and with that information, you can re-configure the project accordingly.
 
 Screenshot of the Discovery panel set to a page limit of 100:
 [[https://github.com/easyling/public/wiki/img/dashboard-discovery-limit.png|alt=Discovery panel limit]]
@@ -100,7 +100,8 @@ Learn more about sitemaps on the standard's website:
 
 ### Using a URL list when running Discovery:
 
-If you happen to have a URL list provided by the client or else, you can also run a limited scan using that list. In this case, the crawler will only visit the URLs on the list.
+If you happen to have a URL list provided by the client, you can also run a limited crawl using that list. In this case, the crawler will only visit the URLs on the list. To do this, you'll use the Add Pages dialog from the Discovery view, and paste either full URLs, or only paths (Easyling will expand paths in the context of the project domain).  
+Make sure you open the dialog from Discovery at this point - using it from Scan will conduct a content extraction crawl, which has a higher cost!
 
 ### Password/login (basic auth, cURL/cookies)
 
