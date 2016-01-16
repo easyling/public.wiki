@@ -156,10 +156,9 @@ Deleting entries from the pages list is not possible for users at this time.
 * Group pages at Advanced Settings:
 
 Handle pages as one if the URL of the pages matches any of the rules specified below. New pages will be translated, but will not be appearing in the Pages list. This is particularly useful when translating certain types of webshops, where the same (or very similar) content is served on many different URLs. 
-Example: to group pages like this (/_el/frontend/project/g3r3b1ye/advanced-settings) together, use /_el/frontend/project/*/advanced-settings. The rules need to start with "/". The "*" character is wildcard.
+Example: to group pages like this (/_el/frontend/project/g3r3b1ye/advanced-settings) together, use `/_el/frontend/project/*/advanced-settings`. The rules need to start with "`/`". The "`*`" character is wildcard.
 
-example:
-`/category/*/ordered/`
+Example: `/category/*/ordered/`
 
 * Group pages by ignoring query parameters:
 
