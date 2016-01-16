@@ -208,8 +208,7 @@ There are a couple of situations, when the X-proxy comes in handy:
 
 An example X-proxy URL: https://de-de-{project_code}-x.app.easyling.com
 
-The X-proxy can be accessed from the pages list under Content (or Discovery) by clicking on the Preview button in the hover toolbar, while holding down the shift button. 
-Or you can just replace the -p for a -x in the normal preview's URL for the same effect.
+The X-proxy can be accessed from the pages list under Content (or Discovery) by clicking on the Preview button in the hover toolbar, while holding down the Ctrl/Cmd button, or you can just replace the -p for a -x in the normal preview's URL for the same effect.
 
 #### Preview-proxy (p)
 
@@ -226,7 +225,7 @@ After publishing the website, the proxy serves content on the chosen domain.
 
 ### CORS
 
-Cross-origin resource sharing.
+Cross-origin resource sharing will likely take place if the site draws content (fonts, generally, but also images or scripts) from elsewhere, or if certain requests are hardwired to use the original domain. In these cases, the affected resources must carry the `Access-Control-Allow-Origin` header, with its value being set to the project's serving domain.
 
 Read more about CORS:
 
