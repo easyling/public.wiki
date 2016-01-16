@@ -127,8 +127,6 @@ The second method is to extract a cookie header and pass it to the proxy after l
 
 The preview proxy is accessible from the Pages list, by clicking the button on the toolbar which appears by hovering over the desired page(s).
 
-[screenshots, chrome dev tools guidance missing]
-
 We cannot guarantee that the cookie extraction method works with all proprietary logins, as there are several solutions which can use additional security measures such as IP checking, or checking the User-Agent header. As all the requests from the proxy and the crawler come from the Google Cloud, it is necessary for the target site to not block them.
 
 * Google Chrome DevTools guide: https://developer.chrome.com/devtools
