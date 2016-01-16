@@ -59,11 +59,6 @@
 + [[Language selector|Publishing#language-selector]]
 + [[Cache maintenance|Publishing#cache-maintenance]]
 
-# Easyling 3-phase workflow #
-
-[Update cycles, best practices](update-cycles)
-
-
 # FAQ #
 
 [White label - how to serve Easyling under your own brand name](whitelabel)
