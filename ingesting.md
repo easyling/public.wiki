@@ -19,17 +19,16 @@ A Scan writes into the database. It extracts and stores the source content.
 When you visit a page with the preview proxy, real-time ingestion occurs.
 Pages with new content downloaded through the proxy will be ingested automatically. When Easyling encounters content without matching source entries, it will create a new entry - new content will show up. Read below for ways to circumvent bleed through in these cases.
 
-### Cache (Source, Binary, Keep)
+### Cache (Source, Target, Keep)
 
 After running a Scan and making sure everything is in order, it's the perfect time to build source cache to avoid future bleed through. 
 Source cache will take a snapshot of the site, and use that to serve any further requests.
 Source cache stores CSS and HTML. Easyling does not store images, form data, etc.
 When a website owner removes images from a banner slideshow for example, even if a Source cache is live and serving, the images are removed and they will show up as missing.
 
-Binary and Keep cache:
-If you think of Source cache as input, then Binary cache is the output - it's just the translations basically.
-Binary cache's primary goal is to speed up the site.
-Keep cache's primary goal is to prevent premature translations from appearing on the site in question.
+Target and Keep cache:
+If you think of Source cache as input, then Binary cache is the output - it's the traslated page at the end of the translation process. The Target cache's primary goal is to speed up the site.
+Keep cache's primary goal is to prevent premature translations from appearing on the site in question - even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site.
 
 ### Entry level exclusion
 
@@ -120,13 +119,11 @@ Population:
 
 Translation memory population is done with the populate button. After clicking Populate, all previously translated content from the project is pushed into the TM.
 
-Export, import:
-
-It is possible to export TMs into the TMX format, and also import them.
+Easyling can then export the TM into a standard TMX file to be integrated into your offline TMs, while the same TMX standard can be used to import your TM and make use of it within Easyling.
 
 Inter-availability:
 
-Translation memories created by user under a project can be attached to another project without the need to export and import.
+Translation memories created by user under a project can be attached to another project (where the same user is owner or backup owner) without the need to export and import.
 
 Concordance search:
 
@@ -148,3 +145,5 @@ The injection applies to every single page served by Easyling.
 CSS Editor: Easyling can be used to insert locale-specific CSS rules into the site being served. The most common use of this feature is to alter the writing direction for non-Latin scripts, such as Arabic.
 
 JavaScript Editor: the JavaScript edited here is inserted into the `<head>` element of every page being served through Easyling. By default, it does not replace any previously present `<script>` elements, being inserted as its own element, but can be used to modify the page behavior in many ways.
+
+Both injected JavaScript and CSS are placed at the very end of the `<head>`, thus can be used to override earlier rules and logic.
