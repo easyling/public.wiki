@@ -52,7 +52,7 @@ You can run Discovery of the site automatically when you create the project, or 
 |-------------|
 |[[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]|  
   
-The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as **Discovered**, and the ones that returned an error message (most commonly *redirection* and *page not found*) are marked **Unvisited** in the list.  
+The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as **Discovered**, and the ones that returned an error message (most commonly *redirection* (HTTP301-302) and *page not found* (HTTP404)) are marked **Unvisited** in the list. For more information on HTTP status codes, see [here](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes "HTTP Status Codes on Wikipedia").  
 Although this process doesn't extract content, it provides a preliminary wordcount and a repetition rate as well. It has a cost of 1EUR per thousand pages.  
   
 Once the discovery is ready, you receive an e-mail notification, and the statistics is updated on the Discovery page. Based on the results you can give a rough estimation for the website translation cost - both in time and money.  
@@ -63,7 +63,7 @@ Please note that the translation/localisation of these resources is not done by 
 You can then remove or add pages to be translated, and run another discovery of the site with the new restricted or broadened options, or you can proceed to the next step, to extract content for translation.
  
 ###Scanning###
-Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
+Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand *source* words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
 
 | Scanning |
 |-------------|
@@ -92,9 +92,10 @@ As content is regularly added to websites, website translation is a never-ending
   
 | Scheduled scan|
 |-------------|
-|[[https://github.com/easyling/public/wiki/img/scheduledScan.jpg|alt=Scheduled scan]]|     
-  
-  
+|[[https://github.com/easyling/public/wiki/img/scheduledScan.jpg|alt=Scheduled scan]]|
+
+Additionally, if a new page, or page with new content is visited through the proxy, either on the live serving domain or in Preview, that content is automatically extracted, and an email notification is sent to the project owner.     
+    
 ###Basic concepts###
   
 | Term | Definition|  
