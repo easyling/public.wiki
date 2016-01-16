@@ -232,33 +232,31 @@ Read more about CORS:
 * https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
 
 ### JSON path / XPath translation
-
-#### XPath translation:
-
-Easyling is able to translate XML (eXtensible Markup Language) files sent by the remote server, according to the XPath standard of specifying elements of the XML structure. Similar to JavaScript translation, entering the “ html” switch will result in the HTML parser being applied, while no switch will parse the match as plaintext.
-
-More about XPath:
-* https://en.wikipedia.org/wiki/XPath/
-
 #### JSON Path translation:
 
 This feature's text-field in Advanced settings contains the capture group definitions used to extract attribute-value pairs from JavaScript files selected for translation/localization. 
-After entering the capture parameters and re-crawling the site, Easyling will display the selected JavaScript files as translatable pages in the pagelist, from where they can be selected for translation in the List View like regular pages, and any values for the selected attributes will be made available as translatable entries, which are treated identical to regular entries. Entering “ html” (N. B. The switch is separated by a space!) after the path specification will result in Easyling applying its HTML parser to the match instead of a plaintext parser, stripping out HTML markup and only offering the actual content for translation (otherwise, should the match contain markup, the translator must take care not to alter it, or risk breaking the translated site).
+After entering the capture parameters and re-crawling the site, Easyling will display the selected JavaScript files as translatable pages in the pagelist, from where they can be selected for translation in the List View like regular pages, and any values for the selected attributes will be made available as translatable entries, which are treated identical to regular entries. Entering “` html`” (N. B. The switch is separated by a space!) after the path specification will result in Easyling applying its HTML parser to the match instead of a plaintext parser, stripping out HTML markup and only offering the actual content for translation (otherwise, should the match contain markup, the translator must take care not to alter it, or risk breaking the translated site).
 
 Our JSON path tester tool can help you locate and validate the paths in question.
 
 More about JSONpath:
 * http://goessner.net/articles/JsonPath/
 
-### Exclusions: path, page, class, ID, translate="no"
+#### XPath translation:
 
+Easyling is able to translate XML (eXtensible Markup Language) files sent by the remote server, according to the XPath standard of specifying elements of the XML structure. Similar to JavaScript translation, entering the “` html`” switch will result in the HTML parser being applied, while no switch will parse the match as plaintext.
+
+More about XPath:
+* https://en.wikipedia.org/wiki/XPath/
+
+### Exclusions: path, page, class, ID, translate="no"
 #### HTML 5 translate="no" attribute
 
 To exclude content from translation, you can use the HTML 5 standard translate="no" attribute. This attribute explicitly tells translation tools to ignore the elements 
 Easyling will ignore these.
 
 Definition and Usage: http://www.w3schools.com/tags/att_global_translate.asp
-A blog post which explains why it's : http://rishida.net/blog/?p=831
+A blog post which explains why it's needed: http://rishida.net/blog/?p=831
 
 ### Path Exclusions
 
