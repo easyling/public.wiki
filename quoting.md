@@ -193,7 +193,7 @@ Read more in our tutorial from ignores to page freezes:
 One way to deal with prices within an e-commerce project in Easyling is to create indicatory prices by translating a single currency, and exchanging prices.
 
 As actual payment gateways feature heavy security, and communication occurs between the backend and the payment gateway which is hidden from the proxy, Easyling is not able to capture this content and translate it.
-Most website owners don't want to be PCI compliant and have their own payment solution implemented. But in this rare case, Easyling works out-of-the-box.
+Most website owners don't want to be PCI compliant and have their own payment solution implemented. But in this rare case, Easyling works out-of-the-box, while also retaining full compliance (Easyling is PCI-compliant, while AppEngine has [annual audits](https://cloud.google.com/security/compliance) for several standards including PCI and SOC).
 
 ### Proxy modes - X, P, live
 
