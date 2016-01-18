@@ -58,7 +58,8 @@
   * [[Serving domain name|Publishing#serving-domain-mode]]
   * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]]
 + [[Language selector|Publishing#language-selector]]
-+ [[Cache maintenance|Publishing#cache-maintenance]]
++ [[Cache maintenance|Publishing#cache-maintenance]]  
++ [[Easyling for Wordpress|Publishing#easyling-for-wordpress]]
 
 # FAQ #
 
