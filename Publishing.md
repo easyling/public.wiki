@@ -51,4 +51,4 @@ Checking the cache status for individual pages from the Pages List:
 ### Easyling for Wordpress  
   
 If the content owner uses WordPress, Easyling provides an option to install the Translation Proxy directly to the CMS. In this case no Translation Proxy fee will be charged by Easyling, but the foreign traffic shall be handled by the content owner’s infrastructure.    
-For more information see our [blog](https://www.easyling.com/blog/easyling-for-wordpress/) or the [WordPress.Org](https://wordpress.org/plugins/easyling-for-wp/screenshots/) site.
+For more information see our [blog](https://www.easyling.com/blog/easyling-for-wordpress/) or the [WordPress.org](https://wordpress.org/plugins/easyling-for-wp/screenshots/).
