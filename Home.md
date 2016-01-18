@@ -2,6 +2,7 @@
 
 [Getting Started With Easyling](Getting-started)  
   + [Workflow overview](Getting-started)  
+  + [Sales tool for LSPs and freelancers](Getting-started)  
   + [Basic concepts](Getting-started)  
  
 # Easyling 3-phase workflow #
