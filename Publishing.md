@@ -3,7 +3,7 @@
   * [[Subdirectory publishing mode|Publishing#subdirectory-publishing-mode]]
 + [[Language selector|Publishing#language-selector]]
 + [[Cache maintenance|Publishing#cache-maintenance]]  
-+ [[Easyling for Wordpress|Publishing#easyling-for-wordpress]
++ [[Easyling for Wordpress|Publishing#easyling-for-wordpress]]
 
 ### Publishing, Domain names (CNAME)
 
