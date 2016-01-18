@@ -9,7 +9,7 @@
   
    - [[Maintenance|Getting-started#maintenance]]
 
-+ [[Sales tool for LSPs and freelancers|Getting-started#Sales-tool-for-LSPs-and-freelancers]]
++ [[Sales tool for LSPs and freelancers|Getting-started#sales-tool-for-lsps-and-freelancers]]
 
 + [[Basic concepts|Getting-started#basic-concepts]]
   
