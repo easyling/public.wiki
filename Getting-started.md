@@ -9,6 +9,8 @@
   
    - [[Maintenance|Getting-started#maintenance]]
 
++ [[Sales tool for LSPs and freelancers|Getting-started#Sales-tool-for-LSPs-and-freelancers]]
+
 + [[Basic concepts|Getting-started#basic-concepts]]
   
 | Workflow overview |
@@ -96,6 +98,13 @@ As content is regularly added to websites, website translation is a never-ending
 
 Additionally, if a new page, or page with new content is visited through the proxy, either on the live serving domain or in Preview, that content is automatically extracted, and an email notification is sent to the project owner.     
     
+  
+###Sales tool for LSPs and freelancers###
+  
+Easyling also offers a Sales Tool to help LSPs and freelancers in growing their business.   
+If you have a well-defined group of potential customers you'd like to offer your translation services to, like hotels or restaurants with only monolingual websites in your area, easyling makes it easy for you to impress the business owners. Just collect the URL addresses, add them to the Sales Tool, and easyling will automatically create a project for all webpages according to the settings you specify. Once the translation and post-editing of the translated main pages are ready, you can send a link to the business owners. If your potential clients are impressed with the translated page and the fact that no IT involvement is required on their end, you have a better chance to win the deal. 
+For more information see our [blog](https://www.easyling.com/blog/try-sales-tool-lsps-freelancers/)  
+
 ###Basic concepts###
   
 | Term | Definition|  
