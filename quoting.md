@@ -77,6 +77,9 @@ You can run Discovery of the site automatically when you create the project, or 
 
 [[https://github.com/easyling/public/wiki/img/discovery.jpg|alt=Run discovery]]  
   
+The process maps the structure of the site by scanning each page for link elements and trying to follow these links. The content of the website is not stored, only the URL address of the visited pages, together with their status info. Any page that is verified to exist is marked as Discovered, and the ones that returned an error message (most commonly redirection (HTTP301-302) and page not found (HTTP404)) are marked Unvisited in the list. For more information on HTTP status codes, see here.
+Although this process doesn't extract content, it provides a preliminary wordcount and a repetition rate as well. It has a cost of 1EUR per thousand pages.
+  
 During the first discovery you can specify a discovery page limit, but you can also run unlimited discovery. By default this limit is set to 100, because it would give you a good overview of the website, and also a comfortable protection should anything go wrong with the website. Unlimited discovery is not recommended, unless you have a very thorough information on the site.
   
 [[https://github.com/easyling/public/wiki/img/discovery_limit.jpg|alt=Discovery limit]]  
@@ -93,7 +96,12 @@ For the time being, a thorough explanation of Easyling's statistics can be found
 ### 102% matches:
 
 A 102% match is a special type of ICE-match, an entire block-level element (say, a paragraph), where every single segment (sentence) is 101% match (the segments match down to the tags, AND the segment immediately before and after are also such matches).
-There's a reason to this - auto-propagation. With auto-propagation, Easyling is able to provide 102% matches for free as only one entry is created in the datastore.
+There's a reason to this - auto-propagation. With auto-propagation, Easyling is able to provide 102% matches for free as only one entry is created in the datastore.  
+  
+Discovery also collects resources from the website, like images, downloadable files, etc. You can find them under Discovery > Resources.
+Please note that the translation/localisation of these resources is not done by easyling, which means that the content of these resources is not extracted for translation. You have the option to replace them with the localised version for every language, and you can also replace external links.
+
+You can then remove or add pages to be translated, and run another discovery of the site with the new restricted or broadened options, or you can proceed to the next step, to extract content for translation.
 
 ### Unlimited Discovery: 
 

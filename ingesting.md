@@ -11,24 +11,49 @@
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
+
+###Scanning  
+
+| Scanning |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/scan.jpg|alt=Scanning]]|  
+  
+
+Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand *source* words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
+
+| Scanning |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/scan_list.jpg|alt=Scanning]]|  
+  
+ 
 ### Scan vs Discovery vs Preview (real-time ingestion)
 
 Discovery does not extract or store content. It is used for merely statistical purposes - such as providing a word count, or mapping a site's URL structure.
-A Scan writes into the database. It extracts and stores the source content.
+A Scan writes into the database. It extracts and stores the source content.  
 
 When you visit a page with the preview proxy, real-time ingestion occurs.
 Pages with new content downloaded through the proxy will be ingested automatically. When Easyling encounters content without matching source entries, it will create a new entry - new content will show up. Read below for ways to circumvent bleed through in these cases.
 
 ### Cache (Source, Target, Keep)
 
-After running a Scan and making sure everything is in order, it's the perfect time to build source cache to avoid future bleed through. 
-Source cache will take a snapshot of the site, and use that to serve any further requests.
+After running a Scan and making sure everything is in order, it's the perfect time to build source cache to avoid future bleed through.  
+  
+
+| Build source cache |
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/build_source_cache.jpg|alt=Build source cache]]|  
+  
+ 
+**Source cache** will take a snapshot of the site, and use that to serve any further requests.
 Source cache stores CSS and HTML. Easyling does not store images, form data, etc.
 When a website owner removes images from a banner slideshow for example, even if a Source cache is live and serving, the images are removed and they will show up as missing.
 
 Target and Keep cache:
-If you think of Source cache as input, then Binary cache is the output - it's the traslated page at the end of the translation process. The Target cache's primary goal is to speed up the site.
-Keep cache's primary goal is to prevent premature translations from appearing on the site in question - even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site.
+If you think of Source cache as input, then Target (formerly Binary) cache is the output - it's the traslated page at the end of the translation process. The **Target cache**'s primary goal is to speed up the site.
+**Keep cache**'s primary goal is to prevent premature translations from appearing on the site in question - even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site.  
+  
+It is now possible to use several Source and Target caches, combined with Keep cache strategy, to serve fully translated content to target-language users, without compromising the freedom to add new content to the original site and the translation workflow. More information [here](https://github.com/easyling/public/wiki/multicache).
+
 
 ### Entry level exclusion
 
@@ -89,13 +114,13 @@ A good online tool for comparing texts:
 
 The translation workflow in Easyling is split into a maximum of four steps: Translation (marked by a T and the color yellow), two steps of Proofreading (first and second marked by a P and Q, and the colors cyan and violet, respectively), and Client approval (marked by the letter C and the color aqua). Any user may be assigned any combination of these steps, useful for restricting access to entries in the List View.
 
-* Owner: Every project has an owner, who has unlimited powers over the project: the owner may add or remove anyone on the project, edit any entry in any language, including adding new languages, any change any setting, including the advanced ones. There can only be one owner on a project, but owners may renounce ownership, designating another user and setting their own privileges.
-* Customer (see next section below also): Customers are designated by the Customer role, and are intended to be representatives of the customer exercising oversight over the content for translation. This role is read-only, meaning despite the target language added to the user, they are unable to actually edit the translation, instead, they are able to move pending segments to either the approved or the excluded state using the “Manage segments” item in the Content menu.
-* Linguists are designated using the Simplified Dashboard feature: this limits the user’s access to the dashboard and the Content menu, only permitting segment editing, and only in their designated language and phase. Linguists can also receive notification emails on project updates, and may be given the power to import/export XLIFF files.
-* Contributors are the default users, capable of editing any entry in their selected language and workflow step, but are prevented from doing anything else on the project. They may receive notification emails and project update emails, but they may not edit their features, nor invite anyone else, nor access any of the advanced settings.
-* Project Managers are designated by their power to invite others onto the project. Other features and roles can be added as well, but care must be exercised not to include other, conflicting roles, which could re-restrict their access.
-* Advanced Project Managers are designated by the eponymous feature. They are given the power to edit languages, as well as any entry in the project, and editing most setting, up to, and including, the URL inclusion-exclusion rules. However, they cannot change segmentation settings, publishing settings, and certain advanced settings.
-* Admins are designated by their Backup Owner role. Their powers equal that of project owners, being able to change any setting and entry, adding or removing users, and modifying the language settings.
+* **Owner**: Every project has an owner, who has unlimited powers over the project: the owner may add or remove anyone on the project, edit any entry in any language, including adding new languages, any change any setting, including the advanced ones. There can only be one owner on a project, but owners may renounce ownership, designating another user and setting their own privileges.
+* **Customer** (see next section below also): Customers are designated by the Customer role, and are intended to be representatives of the customer exercising oversight over the content for translation. This role is read-only, meaning despite the target language added to the user, they are unable to actually edit the translation, instead, they are able to move pending segments to either the approved or the excluded state using the “Manage segments” item in the Content menu.
+* **Linguist**s are designated using the Simplified Dashboard feature: this limits the user’s access to the dashboard and the Content menu, only permitting segment editing, and only in their designated language and phase. Linguists can also receive notification emails on project updates, and may be given the power to import/export XLIFF files.
+* **Contributor**s are the default users, capable of editing any entry in their selected language and workflow step, but are prevented from doing anything else on the project. They may receive notification emails and project update emails, but they may not edit their features, nor invite anyone else, nor access any of the advanced settings.
+* **Project Manager**s are designated by their power to invite others onto the project. Other features and roles can be added as well, but care must be exercised not to include other, conflicting roles, which could re-restrict their access.
+* **Advanced Project Manager**s are designated by the eponymous feature. They are given the power to edit languages, as well as any entry in the project, and editing most setting, up to, and including, the URL inclusion-exclusion rules. However, they cannot change segmentation settings, publishing settings, and certain advanced settings.
+* **Admin**s are designated by their Backup Owner role. Their powers equal that of project owners, being able to change any setting and entry, adding or removing users, and modifying the language settings.
 
 #### Client approval
 
