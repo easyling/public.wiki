@@ -69,7 +69,9 @@
 
 [Contacting Easyling Support](contact-support)
 
-[How to fix XLIFF import errors](import-errors)
+[How to fix XLIFF import errors](import-errors)  
+  
+[Is it possible to set up automated scanning behind secure login?](Automated-scan)
 
 [How to turn LTR websites into RTL](rtl)
 
