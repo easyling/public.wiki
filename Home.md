@@ -63,6 +63,8 @@
 
 # FAQ #
 
+[Using the Multicache](multicache)
+
 [White label - how to serve Easyling under your own brand name](whitelabel)
 
 [Contacting Easyling Support](contact-support)
