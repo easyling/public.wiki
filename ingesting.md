@@ -12,14 +12,15 @@
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
 
-###Scanning  
+##Scanning  
 
+Scanning is practically extracting content from the website for translation. Ideally it is done after Discovery, when you already have a clear idea on what to translate, and maybe a priority list as well. It is always a good idea to start with limited content, and use an incremental model to widen the scope of  translated pages.  
+  
 | Scanning |
 |-------------|
 |[[https://github.com/easyling/public/wiki/img/scan.jpg|alt=Scanning]]|  
   
-
-Scanning is practically extracting content from the website for translation. You can initiate it under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand *source* words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
+You can initiate Scanning under Content. The process is similar to Discovery, but this time content is stored, and this process costs 2EUR per thousand *source* words. Once again, you will receive an e-mail notification once content extraction is ready. You will again receive a list of URL addresses, and the status of the pages will change to **NEW** after extraction. 
 
 | Scanning |
 |-------------|
@@ -55,23 +56,68 @@ If you think of Source cache as input, then Target (formerly Binary) cache is th
 It is now possible to use several Source and Target caches, combined with Keep cache strategy, to serve fully translated content to target-language users, without compromising the freedom to add new content to the original site and the translation workflow. More information [here](https://github.com/easyling/public/wiki/multicache).
 
 
-### Entry level exclusion
+##Translation  
+Once you have the content, you can start translating right away. For the translation process you can either use the built-in online editor, or you can export the extracted content for translation in your preferred CAT tool.  
+  
+With easyling you don't have any limitations on the number of target languages; you can add as many as required, on the project Dashboard, under Languages.  
+  
+| Adding a target language|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/add_target_language.jpg|alt=Add target language]]|   
+  
+###Using the online editor 
+Right after scanning you can open the online editor from the Dashboard, by selecting the **Translation in list view** or the **Highlight view** option next to the target language.  
+  
+| Opening the text for online translation|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/dashboard_translate.jpg|alt=Open for translation]]|  
+  
+You can also open the pages for online translation from **Content / Pages** list. Please note that the **Translation in list view** and the **Highlight view** options are only available if you select one of the target languages under **Language**. By default it is set to the source language, to avoid confusion in case of several target languages.  
+  
+| Opening the text for online translation|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/scan_list_target.jpg|alt=Open for translation]]|  
+  
+The online editor is called Workbench. Although the recommended workflow is to use an external CAT-tool for translation and then do in-context post-editing and review online, our editor still offers very powerful features. It has two views: **List view** and **Highlight view**. 
 
-There are three translation states that segments can be set to.
-Approved, excluded and pending. 
+#####List view  
+List-view is a simple editor that you can use for translation. It takes care of the tags for you, to preserve the integrity of the code. You can, of course, use the project translation memory, and you can also import your own translation memories into the project. In List view you can take advantage of several other functions, like various filtering options, bulk operations and pre-translation.  
+  
+| List view|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/listView.jpg|alt=List view]]|  
+
+#####Highlight view  
+  
+The Highlight view allows for in-context review and post-editing. It shows exactly how the website would look with the translation at its current state - and as such, it might reveal some issues that need attention - like text length, images, etc.  
+Please note that some sites might interfere with the Highlight view's operation via their internal JavaScript defense mechanisms, and render it inoperable. However, this does not affect the translation itself, and the List view remains fully functional.
+ 
+#### Entry level exclusion
+
+There are three translation states that segments can be set to: approved, excluded and pending. 
 The customer role under Dashboard / Sharing Settings is used to give the client access to approve segments. The customer role is a read-only role. 
 
 Clicking the Manage Segments link will show Externalized entries only. The client can choose to approve them for translation, or leave them out of the process.
 This feature is useful, when the client requests to control what goes into the translation process.
 
-### Page Freeze and Dictionary Freeze
+#### Page Freeze and Dictionary Freeze
 
 These two functions go hand-in-hand. Page freeze prevents picking up pages and adding them to the pages list.
 TM freeze prevents addition of new content, when it's turned on no new content makes it to the dictionary.
 
 See this tutorial for more information on freezes: http://lesson102.tutorial.easyling.com/
 
-### XLIFF export + work packages
+###Using your preferred CAT tool for translation  
+As easyling supports the standard XLIFF format, you can export a bilingual file for translation in an external CAT tool. The available export formats are standard XLIFF and CSV, and some pre-configured export options are also available  for the most commonly used CAT-tools.  
+  
+  
+| XLIFF export|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/export_XLIFF.jpg|alt=XLIFF export]]|  
+
+Once translation is ready, you can import the translated XLIFF back to review and check the layout on the online editor interface in Highlight View, and make all the necessary correction.
+  
+##### XLIFF export + work packages
 
 Work package generation is the recommended method of dealing with exports.
 
@@ -84,7 +130,7 @@ When creating a work package you can filter for several aspects. You can create 
 A timeline can also be set. This can range from project creation to the latest action taken on the project.
 This lets you filter for content picked up in a desired time-frame.
 
-### XLIFF import + log
+##### XLIFF import + log
 
 Every time an import is done an email is sent out containing an import log.
 Usually the import log only consists of two lines: import started and import finished.
@@ -109,10 +155,38 @@ A good online tool for comparing texts:
 * http://text-compare.com
 
 ### Translation Workflow integration (client approval, proofreading)
+Easyling offers 4 different pre-defined workflow options:  
+- Simple translation  
+- Translation + Proofreading  
+- Translation + Proofreading + Client approval  
+- Translation + 2xProofreading + Client approval  
+    
+| Translation workflow|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/translation_workflow.jpg|alt=Translation workflow]]|
+  
+You can select the appropriate workflow on the Dashboard, under Project workflow. This setting can be changed at any stage of the project, and the available roles will be determined by this workflow setting.  
+  
+You can invite as many participants to the translation project as needed,from the Dashboard / Sharing settings. When you send the invitation, you can add several settigs that determine the rights of the user you invite, such as: role, assigned languages, features, workflow role(s). You can also enable e-mail notifications by checking the notification icon in the last column.    
+    
+| Invite|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/invite.jpg|alt=Invite]]|  
 
 #### Roles
-
-The translation workflow in Easyling is split into a maximum of four steps: Translation (marked by a T and the color yellow), two steps of Proofreading (first and second marked by a P and Q, and the colors cyan and violet, respectively), and Client approval (marked by the letter C and the color aqua). Any user may be assigned any combination of these steps, useful for restricting access to entries in the List View.
+######workflow roles
+The translation workflow in Easyling is split into a maximum of four steps:  
+**Translation** (marked by a T and the color yellow),  
+two steps of **Proofreading** (first and second marked by a P and Q, and the colors cyan and violet, respectively), and  
+**Client approval** (marked by the letter C and the color aqua).  
+You can specify these workflow roles when you invite users, and you can also edit them at any later stage under Dashboard / Sharing settings.  Any user may be assigned any combination of these steps, useful for restricting access to entries in the List View.  
+  
+| Workflow roles|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/invite_roles.jpg|alt=Workflow roles]]| 
+  
+######Project roles
+Based on the project features that are available for a user, the following project ropes are available:  
 
 * **Owner**: Every project has an owner, who has unlimited powers over the project: the owner may add or remove anyone on the project, edit any entry in any language, including adding new languages, any change any setting, including the advanced ones. There can only be one owner on a project, but owners may renounce ownership, designating another user and setting their own privileges.
 * **Customer** (see next section below also): Customers are designated by the Customer role, and are intended to be representatives of the customer exercising oversight over the content for translation. This role is read-only, meaning despite the target language added to the user, they are unable to actually edit the translation, instead, they are able to move pending segments to either the approved or the excluded state using the “Manage segments” item in the Content menu.
@@ -120,7 +194,13 @@ The translation workflow in Easyling is split into a maximum of four steps: Tran
 * **Contributor**s are the default users, capable of editing any entry in their selected language and workflow step, but are prevented from doing anything else on the project. They may receive notification emails and project update emails, but they may not edit their features, nor invite anyone else, nor access any of the advanced settings.
 * **Project Manager**s are designated by their power to invite others onto the project. Other features and roles can be added as well, but care must be exercised not to include other, conflicting roles, which could re-restrict their access.
 * **Advanced Project Manager**s are designated by the eponymous feature. They are given the power to edit languages, as well as any entry in the project, and editing most setting, up to, and including, the URL inclusion-exclusion rules. However, they cannot change segmentation settings, publishing settings, and certain advanced settings.
-* **Admin**s are designated by their Backup Owner role. Their powers equal that of project owners, being able to change any setting and entry, adding or removing users, and modifying the language settings.
+* **Admin**s are designated by their Backup Owner role. Their powers equal that of project owners, being able to change any setting and entry, adding or removing users, and modifying the language settings.  
+
+You can specify these project roles when you invite peoplte to participate by enabling the appropriate features, and you can also modify them at any later stage under Dashboerd / Sharing settings. 
+   
+| Project roles|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/invite_features.jpg|alt=Project roles]]|   
 
 #### Client approval
 
