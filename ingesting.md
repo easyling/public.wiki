@@ -50,7 +50,7 @@ Source cache stores CSS and HTML. Easyling does not store images, form data, etc
 When a website owner removes images from a banner slideshow for example, even if a Source cache is live and serving, the images are removed and they will show up as missing.
 
 Target and Keep cache:
-If you think of Source cache as input, then Target (formerly Binary) cache is the output - it's the traslated page at the end of the translation process. The **Target cache**'s primary goal is to speed up the site.
+If you think of Source cache as input, then Target (formerly Binary) cache is the output - it's the translated page at the end of the translation process. The **Target cache**'s primary goal is to speed up the site.
 **Keep cache**'s primary goal is to prevent premature translations from appearing on the site in question - even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site.  
   
 It is now possible to use several Source and Target caches, combined with Keep cache strategy, to serve fully translated content to target-language users, without compromising the freedom to add new content to the original site and the translation workflow. More information [here](https://github.com/easyling/public/wiki/multicache).
@@ -167,7 +167,7 @@ Easyling offers 4 different pre-defined workflow options:
   
 You can select the appropriate workflow on the Dashboard, under Project workflow. This setting can be changed at any stage of the project, and the available roles will be determined by this workflow setting.  
   
-You can invite as many participants to the translation project as needed,from the Dashboard / Sharing settings. When you send the invitation, you can add several settigs that determine the rights of the user you invite, such as: role, assigned languages, features, workflow role(s). You can also enable e-mail notifications by checking the notification icon in the last column.    
+You can invite as many participants to the translation project as needed,from the Dashboard / Sharing settings. When you send the invitation, you can add several settings that determine the rights of the user you invite, such as: role, assigned languages, features, workflow role(s). You can also enable e-mail notifications by checking the notification icon in the last column.    
     
 | Invite|
 |-------------|
@@ -196,7 +196,7 @@ Based on the project features that are available for a user, the following proje
 * **Advanced Project Manager**s are designated by the eponymous feature. They are given the power to edit languages, as well as any entry in the project, and editing most setting, up to, and including, the URL inclusion-exclusion rules. However, they cannot change segmentation settings, publishing settings, and certain advanced settings.
 * **Admin**s are designated by their Backup Owner role. Their powers equal that of project owners, being able to change any setting and entry, adding or removing users, and modifying the language settings.  
 
-You can specify these project roles when you invite peoplte to participate by enabling the appropriate features, and you can also modify them at any later stage under Dashboerd / Sharing settings. 
+You can specify these project roles when you invite people to participate by enabling the appropriate features, and you can also modify them at any later stage under Dashboard / Sharing settings. 
    
 | Project roles|
 |-------------|
