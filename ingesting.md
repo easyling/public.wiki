@@ -1,13 +1,24 @@
-+ [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
-+ [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
-+ [[Entry level exclusion|ingesting#entry-level-exclusion]]
-+ [[Page freeze and Dictionary Freeze|ingesting#page-freeze-and-dictionary-freeze]]
-+ [[XLIFF export + work packages|ingesting#xliff-export--work-packages]]
-+ [[XLIFF import + log|ingesting#xliff-import--log]]
-+ [[Translation workflow integration|ingesting#translation-workflow-integration-client-approval-proofreading]]
-   * [[Roles|ingesting#roles]]
-   * [[Client approval|ingesting#client-approval]]
++ [[Scanning|ingesting#scanning]]
+    + [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
+    + [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
++ [[Translation|ingesting#translation]]
+    + [[Using the online editor|ingesting#using-the-online-editor]]
+        * [[List view|ingesting#list-view]]
+        * [[Highlight view|ingesting#highlight-view]]
+    + [[Using your preferred CAT tool for translation|ingesting#using-your-preferred-cat-tool-for-translation]]
+        * [[XLIFF export + work packages|ingesting#xliff-export--work-packages]]
+        * [[XLIFF import + log|ingesting#xliff-import--log]]
+    + [[Translation workflow integration|ingesting#translation-workflow-integration-client-approval-proofreading]]
+        * [[Roles|ingesting#roles]]
+            * [[workflow roles|ingesting#workflow-roles]]
+            * [[project roles|ingesting#project-roles]]
+    + [[Client approval|ingesting#client-approval]]
+    + [[Entry level exclusion|ingesting#entry-level-exclusion]]
+    + [[Page freeze and Dictionary Freeze|ingesting#page-freeze-and-dictionary-freeze]]
 + [[Translation memory|ingesting#translation-memory-populate-and-confirm]]
+            * [[Populate|ingesting#populate]]
+            * [[Concordance search|ingesting#concordance-search]]
+            * [[Inter-availability|ingesting#inter-availability]]
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
@@ -106,7 +117,7 @@ Once translation is ready, you can import the translated XLIFF back to review an
 ##### XLIFF export + work packages
 
 You can export the content for translation right away, or you can choose to create a work package first. By creating a work package you can take advantage of several filtering options for the content to be exported, so work package generation is the recommended method for handling exports.  
-You can create a workl package under Content / Work packages by clicking the "+" icon, Add new work package. You will receive an e-mail notification when your package is ready. 
+You can create a work package under Content / Work packages by clicking the "+" icon, Add new work package. You will receive an e-mail notification when your package is ready. 
 
 | Add new work package|
 |-------------|
