@@ -92,20 +92,6 @@ List-view is a simple editor that you can use for translation. It takes care of 
 The Highlight view allows for in-context review and post-editing. It shows exactly how the website would look with the translation at its current state - and as such, it might reveal some issues that need attention - like text length, images, etc.  
 Please note that some sites might interfere with the Highlight view's operation via their internal JavaScript defense mechanisms, and render it inoperable. However, this does not affect the translation itself, and the List view remains fully functional.
  
-#### Entry level exclusion
-
-There are three translation states that segments can be set to: approved, excluded and pending. 
-The customer role under Dashboard / Sharing Settings is used to give the client access to approve segments. The customer role is a read-only role. 
-
-Clicking the Manage Segments link will show Externalized entries only. The client can choose to approve them for translation, or leave them out of the process.
-This feature is useful, when the client requests to control what goes into the translation process.
-
-#### Page Freeze and Dictionary Freeze
-
-These two functions go hand-in-hand. Page freeze prevents picking up pages and adding them to the pages list.
-TM freeze prevents addition of new content, when it's turned on no new content makes it to the dictionary.
-
-See this tutorial for more information on freezes: http://lesson102.tutorial.easyling.com/
 
 ###Using your preferred CAT tool for translation  
 As easyling supports the standard XLIFF format, you can export a bilingual file for translation in an external CAT tool. The available export formats are standard XLIFF and CSV, and some pre-configured export options are also available  for the most commonly used CAT-tools.  
@@ -119,22 +105,36 @@ Once translation is ready, you can import the translated XLIFF back to review an
   
 ##### XLIFF export + work packages
 
-Work package generation is the recommended method of dealing with exports.
+You can export the content for translation right away, or you can choose to create a work package first. By creating a work package you can take advantage of several filtering options for the content to be exported, so work package generation is the recommended method for handling exports.  
+You can create a workl package under Content / Work packages by clicking the "+" icon, Add new work package. You will receive an e-mail notification when your package is ready. 
+
+| Add new work package|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/package.jpg|alt=Add new work package]]|  
 
 Once you create a work package, after naming it Easyling creates an internal package in our database which then may be be filtered further. 
-Once a Work package is generated it becomes accessible in other parts of Easyling. Just to name one, you can filter for Work packages in the Workbench, making it easier to edit only select content. 
-Work packages can be exported as XLIFF. Exports can be done automatically on creation, or manually via the work packages menu.
+Once a Work package is generated it becomes accessible in other parts of Easyling. Just to name one, you can filter for Work packages in the Workbench, making it easier to edit only select content - like entries translated by MT solutions. 
+Work packages can be exported as XLIFF. Exports can be done automatically on creation, or manually via the work packages menu.  
+  
+| Creating packages|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/package_create.jpg|alt=Creating packages]]| 
 
-When creating a work package you can filter for several aspects. You can create work packages from select pages or folder just to name a few.
+When creating a work package you can filter for several aspects. You can create work packages from select pages or folders, but you also have the option to create a separate work package for every page.  
 
 A timeline can also be set. This can range from project creation to the latest action taken on the project.
 This lets you filter for content picked up in a desired time-frame.
 
 ##### XLIFF import + log
 
-Every time an import is done an email is sent out containing an import log.
+When the translation of your XLIFF is ready, you can import the file back under Content / Import translation. You can import your files one-by-one, or several files in one single .ZIP file. When the import is done an email is sent out containing an import log.  
+  
+| Import XLIFF|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/import_XLIFF.jpg|alt=Import XLIFF]]|  
+
 Usually the import log only consists of two lines: import started and import finished.
-However the log can be of great use should anything go wrong during an import.
+However the log can be of great use should anything go wrong during an import. (See [import errors](https://github.com/easyling/public/wiki/import-errors))
 
 Using the log, you can search for a problematic segment in the XLIFF imported by searching for it's unique ID, the TM key. 
 
@@ -215,28 +215,55 @@ When set to Pending or Excluded, new segments picked up will acquire that state 
 In the Sharing Settings menu, the customer role can be assigned for this purpose.
 Important: The client role is read-only. Anyone assigned this role won't be able to edit content, but approve them for translation. If you are unable to edit segments on the Workbench, please check Sharing Settings first.
 
+#### Entry level exclusion
+
+There are three translation states that segments can be set to: approved, excluded and pending. 
+The customer role under Dashboard / Sharing Settings is used to give the client access to approve segments. The customer role is a read-only role. 
+
+Clicking the Manage Segments link will show Externalized entries only. The client can choose to approve them for translation, or leave them out of the process.
+This feature is useful, when the client requests to control what goes into the translation process.
+
+#### Page Freeze and Dictionary Freeze
+
+These two functions go hand-in-hand. Page freeze prevents picking up pages and adding them to the pages list.
+TM freeze prevents addition of new content, when it's turned on no new content makes it to the dictionary.
+
+See this tutorial for more information on freezes: http://lesson102.tutorial.easyling.com/
 
 ### Translation Memory (populate and confirm)
 
-You can create your own TMs in Easyling. It is useful for example when transferring from a staging site's project to a live site's project.
+You can create your own TMs in Easyling on the Dashboard, under Translation memory.  
+  
+| Create translation memory|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/create_TM.jpg|alt=Create translation memory]]|   
 
-Population:
+The translation memory has no language restrictions, so it can handle as many languages as easyling offers, and it can be used in any project. Please note that by default no translation memory is created, so you have to create it manually, and assign to the project where you intend to use it. A translation memory can be assigned only by the person who created the memory (the owner), and only to projects where the translation memory owner is the project owner or has backup owner project role.  
+using a translation memory is optional, but it has clear advantages. Without a translation memory you can take advantage only of 102% matches, you can't import your own translation memories for use in the project. It is also useful when transferring from a staging site's project to a live site's project.
 
+######Populate:
 Translation memory population is done with the populate button. After clicking Populate, all previously translated content from the project is pushed into the TM.
+  
+| Populate translation memory|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/tm_options.jpg|alt=Populate translation memory]]|   
 
 Easyling can then export the TM into a standard TMX file to be integrated into your offline TMs, while the same TMX standard can be used to import your TM and make use of it within Easyling.
 
-Inter-availability:
+######Concordance search:
+You can input a search string in the "Search for suggestions" text area, under the Translation Memory menu. Suggestions also come up in the Workbench.  
 
+######Inter-availability:
 Translation memories created by user under a project can be attached to another project (where the same user is owner or backup owner) without the need to export and import.
 
-Concordance search:
 
-You can input a search string in the "Search for suggestions" text area, under the Translation Memory menu. Suggestions also come up in the Workbench.
+#### Pre-translation (with a TM)
 
-### Pre-translation (with a TM)
-
-Easyling can use translation memories to aid in the pre-translation of the site. Memories can be imported from standards-compliant TMX files, or can be populated from the project itself. Once a memory has been created, it will remain accessible to the user across projects, to be used for pre-translation. Memories can also be exported in the same TMX format they are imported in.
+Easyling can use translation memories to aid in the pre-translation of the site. Memories can be imported from standards-compliant TMX files, or can be populated from the project itself. Once a memory has been created, it will remain accessible to the user across projects, to be used for pre-translation. Memories can also be exported in the same TMX format they are imported in.  
+  
+| Pre-translation|
+|-------------|
+|[[https://github.com/easyling/public/wiki/img/pre-translate.jpg|alt=Pre-translation]]|   
 
 During pre-translation, confidence level thresholds can be set for using the memory contents, as well as for automatically confirming these entries. Several memories can be assigned to a given project, and pre-translation will use all of them at once to draw translations from, however, only the default memory can be written to on the project.
 
