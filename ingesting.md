@@ -16,9 +16,9 @@
     + [[Entry level exclusion|ingesting#entry-level-exclusion]]
     + [[Page freeze and Dictionary Freeze|ingesting#page-freeze-and-dictionary-freeze]]
 + [[Translation memory|ingesting#translation-memory-populate-and-confirm]]
-        * [[Populate|ingesting#populate]]
-        * [[Concordance search|ingesting#concordance-search]]
-        * [[Inter-availability|ingesting#inter-availability]]
+        + [[Populate|ingesting#populate]]
+        + [[Concordance search|ingesting#concordance-search]]
+        + [[Inter-availability|ingesting#inter-availability]]
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 
