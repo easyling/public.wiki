@@ -25,7 +25,7 @@ You have to check for new content manually each time, by following this procedur
 |[[https://github.com/easyling/public/wiki/img/network_dev.jpg|alt=get cookie]]|   
   
 7) Scroll up to the first item and click on it.  
-8) Under headers scroll to the cookie header (among request headers), and copy the entite header.  
+8) Under headers scroll to the cookie header (among request headers), and copy the entire header.  
   
 | Cookie header |
 |-------------|
