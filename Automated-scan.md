@@ -10,7 +10,7 @@ You have to check for new content manually each time, by following this procedur
 3.a) Visit the page with the login, if it is listed, and click **Preview**.  
 **OR**  
 3.b1) Go to the **Preview** of the front page (the "/", the first one on the Pages list). It will give you the front page through the proxy.  
-3.b2) Go to the address bad and type in the URL of the login-protected page.  
+3.b2) Go to the address bar and type in the URL of the login-protected page.  
   
 | Login page through the proxy |
 |-------------|
