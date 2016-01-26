@@ -94,4 +94,13 @@ The reason for this error is usually a coding mismatch: all our XLIFF files are 
   
 6) Re-export the XLIFF with UTF-8 encoding and upload it. It should give no error message now.  
   
+
+**Error**:  
+***The project does not have the target language 'LG'***
+
+**Fixing**:  
+Please make sure that you have the indicated language as target language in your project.  
+If you're trying to import an XLIFF that was originally exported from your current project, the reason might be that your CAT-tool truncated the language code. The supported format for easyling is *'language-LOCALE'*, using the standard 2-letter codes, like 'en-GB', 'en-US', 'fr-FR', etc. 
+You can fix this error by re-naming the XLIFF file to be imported, to reflect the proper language settings.  
+You can check the original XLIFF name from the **Export list** available under ***Content / Previous exports***  
  
