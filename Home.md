@@ -42,6 +42,7 @@
 ###[Section 2: Scanning, initial translation](ingesting)  
 + [[Scanning|ingesting]]
     + [[Scan vs Discovery vs. Preview|ingesting]]
+    + [[Scanning/Discovery of a single language on multi-language sites|ingesting]]
     + [[Cache (Source, Binary, Keep)|ingesting]]
 + [[Translation|ingesting]]
     + [[Using the online editor|ingesting]]
@@ -63,6 +64,7 @@
     * [[Inter-availability|ingesting]]
 + [[Pre-translation|ingesting]]
 + [[Layout issues|ingesting]]
++ [[Localization of resources|ingesting]]
 
 ###[Section 3: Publishing, maintenance](Publishing)
 + [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
