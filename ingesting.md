@@ -23,10 +23,6 @@
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 + [[Localization of resources|ingesting#localization-of-resources]]
-<<<<<<< HEAD
-
-=======
->>>>>>> 5271b2ce3875ba1bc717e3e6a0c74c34de96581a
 
 ##Scanning  
 
