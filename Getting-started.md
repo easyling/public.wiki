@@ -114,4 +114,12 @@ For more information see our [blog](https://www.easyling.com/blog/try-sales-tool
 | Resource | Binary content found on the website (images, PDFs, CSS and JS files, etc.) |  
 | Workbench | The online editing view of easyling |  
 | List view | The main view of the Workbench; a simple editor for online translation|  
-| Highlight view | The secondary view mode of workbench, allowing for in-context editing | 
+| Highlight view | The secondary view mode of workbench, allowing for in-context editing |  
+| Bleedthrough | When newly added, untranslated content appears on the translated site in the original language |  
+| Keep cache strategy | The strategy used to avoid bleedthrough. The last fully translated version is available on the translated pages, and new content is only added when the translation is ready |  
+| Exclusion rule | A rule specified for explicitly excluding pages from the translatable list |  
+| Inclusion rule | A rule specified for explicitly including pages in the translatable list |  
+| Page freeze | No new items can be added to the page-list marked for translation |  
+| Dictionary freeze | No new items can be added to the translation memory. Only available when Page freeze is activated. |  
+| 102% match | Strong contextual repetition. Every single segment within a block is a 101% match, and all tags are identical. |  
+| 101% match | Contextual repetition. Both tags within the segment and the neighbouring segments are repetitions / exact matches.|
