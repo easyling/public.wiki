@@ -1,11 +1,77 @@
 
++ [Dashboard](Menu-overview#dashboard)
+
+   - [Website settings](Menu-overview#website-settings)
+
+   - [Project statistics](Menu-overview#project-statistics)
+
+   - [Alarm](Menu-overview#alarm)
+  
+   - [Audit log](Menu-overview#audit-log)  
+
+   - [Sharing settings](Menu-overview#sharing-settings)
+
+   - [Link projects](Menu-overview#link-projects)
+
+   - [Page cache](Menu-overview#page-cache)
+
+   - [Path settings](Menu-overview#path-settings)
+
+   - [Advanced settings](Menu-overview#advanced-settings)
+  
+   - [Translation memory](Menu-overview#translation-memory)
+
+   - [Pre-translate](Menu-overview#pre-translate)
+
+   - [Auto pre-translate](Menu-overview#auto-pre-translate)
+
+   - [Delete project](Menu-overview#delete-project)
+
++ [Discovery](Menu-overview#discovery)
+  
+   - [Resources](Menu-overview#resources)
+
+   - [External links](Menu-overview#external-links)
+
++ [Content](Menu-overview#content)
+
+   - [Pages](Menu-overview#pages)
+
+   - [Resources](Menu-overview#resources)
+
+   - [External links](Menu-overview#external links)
+
+   - [Manage segments](Menu-overview#manage-segments)
+
+   - [Work packages](Menu-overview#work-packages)
+
+   - [Import translation](Menu-overview#import-translation)
+
+   - [Export translation](Menu-overview#export-translation)
+
+   - [Previous exports](Menu-overview#previous-exports)
+  
++ [Page modifiers](Menu-overview#page-modofiers)
+
+   - [CSS editor](Menu-overview#css-editor)
+ 
+   - [JavaScript editor](Menu-overview#javascript-editor)
+ 
+   - [Content override](Menu-overview#content-override)
+  
++ [Publish website](Menu-overview#publish-website)
+
+   - [Domain settings](Menu-overview#domain-settings)
+
+   - [Language selector](Menu-overview#language-selector)
+  
+   - [Wordpress plugin](Menu-overview#wordpress-plugin)
+  
+
 ###Dashboard
 
 Dashboard is available right after you create or select your project, and this is where you have access to your project-specific settings.
 You have 11 menu items under Dashboard, and the most important project settings are available on the main page of Dashboard. 
-  
-/img: Dashboard.jpg./
-
 
 #####Website settings
 
