@@ -1,6 +1,6 @@
 + [[Scanning|ingesting#scanning]]
     + [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
-    + [[Scanning/Discovery of a single language on multi-language sites|ingesting#scanning/discovery-of-a-single-language-on-multi-language-sites]]
+    + [[Scanning/Discovery of a single language on multi-language sites|ingesting#scanningdiscovery-of-a-single-language-on-multi-language-sites]]
     + [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
 + [[Translation|ingesting#translation]]
     + [[Using the online editor|ingesting#using-the-online-editor]]
