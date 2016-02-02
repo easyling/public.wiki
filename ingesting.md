@@ -21,6 +21,7 @@
     * [[Inter-availability|ingesting#inter-availability]]
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
++ [[Localization of resources|ingesting#localization-of-resources]]
 
 
 ##Scanning  
@@ -289,4 +290,16 @@ CSS Editor: Easyling can be used to insert locale-specific CSS rules into the si
 
 JavaScript Editor: the JavaScript edited here is inserted into the `<head>` element of every page being served through Easyling. By default, it does not replace any previously present `<script>` elements, being inserted as its own element, but can be used to modify the page behavior in many ways.
 
-Both injected JavaScript and CSS are placed at the very end of the `<head>`, thus can be used to override earlier rules and logic.
+Both injected JavaScript and CSS are placed at the very end of the `<head>`, thus can be used to override earlier rules and logic.  
+  
+###Localization of resources
+You have the option to replace images, downloadable files and other resources with their localized version. Please note that the content of these resources is not extracted for translation, so you have to translate / edit them separately.
+
++ Please make sure that you see the appropriate target language selected on the left side menu.
++ Navigate to the original resource in the **Resources** view of the **Content** section. 
++ Hover over the thumbnail of the resource. A green '+' icon should appear.
++ Click this icon. It marks the image as 'localizable', i.e. a candidate for replacement.
++ Select the replacement file and upload it. It will immediately replace the original, and the new resource will show up on te translated site.
++ Check the Preview to see if the image was replaced properly.
++ Repeat these steps for all images and all target languages that need localized versions.  
+***Please note that you can replace only 1 resource, for 1 target language at one time.***

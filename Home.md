@@ -63,6 +63,7 @@
     * [[Inter-availability|ingesting]]
 + [[Pre-translation|ingesting]]
 + [[Layout issues|ingesting]]
++ [[Localization of resources|ingesting]]
 
 ###[Section 3: Publishing, maintenance](Publishing)
 + [[Publishing, domain names (CNAME)|Publishing#publishing-domain-names-cname]]
