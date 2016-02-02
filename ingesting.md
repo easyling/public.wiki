@@ -1,6 +1,7 @@
 + [[Scanning|ingesting#scanning]]
     + [[Scan vs Discovery vs. Preview|ingesting#scan-vs-discovery-vs-preview-real-time-ingestion]]
-    + [[Cache (Source, Binary, Keep)|ingesting#cache-source-binary-keep]]
+    + [[Scanning/Discovery of a single language on multi-language sites|ingesting#scanningdiscovery-of-a-single-language-on-multi-language-sites]]
+    + [[Cache (Source, Binary, Keep)|ingesting#cache-source-target-keep]]
 + [[Translation|ingesting#translation]]
     + [[Using the online editor|ingesting#using-the-online-editor]]
         * [[List view|ingesting#list-view]]
@@ -22,7 +23,10 @@
 + [[Pre-translation|ingesting#pre-translation-with-a-tm]]
 + [[Layout issues|ingesting#layout-issues-text-expansion-rtl]]
 + [[Localization of resources|ingesting#localization-of-resources]]
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5271b2ce3875ba1bc717e3e6a0c74c34de96581a
 
 ##Scanning  
 
@@ -45,7 +49,18 @@ Discovery does not extract or store content. It is used for merely statistical p
 A Scan writes into the database. It extracts and stores the source content.  
 
 When you visit a page with the preview proxy, real-time ingestion occurs.
-Pages with new content downloaded through the proxy will be ingested automatically. When Easyling encounters content without matching source entries, it will create a new entry - new content will show up. Read below for ways to circumvent bleed through in these cases.
+Pages with new content downloaded through the proxy will be ingested automatically. When Easyling encounters content without matching source entries, it will create a new entry - new content will show up. Read below for ways to circumvent bleed through in these cases.  
+  
+###Scanning/Discovery of a single language on multi-language sites  
+  
+How to set Scanning/Discovery to a single language on a multi-lingual site depends on how the different languages are handled by the website - and also on your available resources.
+
+If the languages are on different subdomains (like "**es.**example.com" and "**de.**example.com"), you can simply create the project for the subdomain corresponding the language you need as a source. 
+
+If they are on subpaths (such as "example.com/es" and "example.com/en"), you can use the Rule Editor in Easyling (the "gear" icon to the left of the search field on the Pages list) to include only the appropriate "**/lg**" path, and no other language paths will be considered.
+
+Alternatively, if you have a subscription to the **Google Translate API**, you can use its language detection feature to detect the language of each page visited, and instruct Easyling to process only those that match the source language of the project.   
+**Please note that Google Translate API is a paying service.**
 
 ### Cache (Source, Target, Keep)
 

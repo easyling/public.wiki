@@ -42,6 +42,7 @@
 ###[Section 2: Scanning, initial translation](ingesting)  
 + [[Scanning|ingesting]]
     + [[Scan vs Discovery vs. Preview|ingesting]]
+    + [[Scanning/Discovery of a single language on multi-language sites|ingesting]]
     + [[Cache (Source, Binary, Keep)|ingesting]]
 + [[Translation|ingesting]]
     + [[Using the online editor|ingesting]]
