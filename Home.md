@@ -96,4 +96,6 @@
 
 [How to fix publishing issues](How-to-fix-publishing-issues)
 
+[Questions related to images](Questions-related-to-images)
+
 [On HTTPS/SSL Certificates](ssl)
