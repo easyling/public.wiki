@@ -94,4 +94,6 @@
 
 [How to improve SEO with the use of the hreflang appendage](hreflang)
 
+[How to fix publishing issues](How-to-fix-publishing-issues)
+
 [On HTTPS/SSL Certificates](ssl)
