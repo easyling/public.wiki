@@ -98,4 +98,6 @@
 
 [Questions related to images](Questions-related-to-images)
 
+[Questions related to XLIFF workflow](Questions-related-to-XLIFF-workflow)
+
 [On HTTPS/SSL Certificates](ssl)
