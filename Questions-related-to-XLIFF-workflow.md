@@ -4,8 +4,8 @@
 **b) Will I be charged for importing unchanged segments as well?**  
 **c) Alternatively, if I do the update in the online editor, can I import the changes to my CAT?**
 
-a) Re-importing an XLIFF will overwrite only the segments where the translation is different from the one that is already available.
-b) If the translation is not changed (or import fails for some reason) for a segment, no writing operation is done on database - and as such, no charges will apply.
+a) Re-importing an XLIFF will overwrite only the segments where the translation is different from the one that is already available.  
+b) If the translation is not changed (or import fails for some reason) for a segment, no writing operation is done on database - and as such, no charges will apply.  
 c) If you use a translation memory for your project (please note that a TM is not created by default!), you can populate it from the uploaded XLIFF. Creating a TM gives you a filtering possibility - so you can choose to export only selected segments from the TM in the standard TMX format, so that you could import it into your CAT to update your TM there.  
   
 **Q: When I'm importing an XLIFF, can I set all the added translation to Confirmed, so that they automatically are ready for the proofreading stem?**
