@@ -1,5 +1,5 @@
-[Translated page doesn't show up]()
-[Translated page is not listed in Google search results]()
+[Translated page doesn't show up](How-to-fix-publishing-issues#translated-page-doesnt-show-up)  
+[Translated page is not listed in Google search results](How-to-fix-publishing-issues#translated-page-is-not-listed-in-google-search-results)
 
 
 ### Translated page doesn't show up  
