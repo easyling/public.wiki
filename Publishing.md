@@ -4,7 +4,7 @@
 + [[Language selector|Publishing#language-selector]]
 + [[Cache maintenance|Publishing#cache-maintenance]]  
 + [[Easyling for Wordpress|Publishing#easyling-for-wordpress]]
-+ [[Project maintenance|Project-maintenance]]
++ [[Different content versions|Publishing#different-content-versions]]
 
 ### Publishing, Domain names (CNAME)
 
@@ -52,4 +52,28 @@ Checking the cache status for individual pages from the Pages List:
 ### Easyling for Wordpress  
   
 If the content owner uses WordPress, Easyling provides an option to install the Translation Proxy directly to the CMS. In this case no Translation Proxy fee will be charged by Easyling, but the foreign traffic shall be handled by the content owner’s infrastructure.    
-For more information see our [blog](https://www.easyling.com/blog/easyling-for-wordpress/) or the [WordPress.org](https://wordpress.org/plugins/easyling-for-wp/screenshots/).
+For more information see our [blog](https://www.easyling.com/blog/easyling-for-wordpress/) or [WordPress.org](https://wordpress.org/plugins/easyling-for-wp/screenshots/).  
+  
+### Different content versions
+Companies with global presence might need flexibility to tailor their publicly available content. They might want to offer different product ranges in different regions - and they might want to launch content in various languages at the same time. Easyling offers this flexibility.
+
+#####Different content for different regions
+It is not unusual for companies to offer different product-ranges in different countries or regions; certain models might might be available for customers, let's say, in Europe, but not in the Americas, or vice versa. Also, they need to make sure that they provide the regionally adapted content in the appropriate language, so that, e.g. the Spanish and Portuguese pages in Europe would show the same content in different languages, and also customers in Canada and France would see different content in the same language, French.  
+  
+In this case both language and region affect the website, and the combination of the two determines the content to be displayed. Thus, both have to be indicated in the URL in a way. In Easyling you can choose one of the following two approaches:  
+
+1: use the domain name to indicate the language, and the URL to indicate the region. In this case you would get URLs like `fr.company.com/es/digitalcamera_list` for a product catalogue in French for Spanish visitors, and  `en.company.com/de/digitalcamera_list` displaying a different product listing targeted at visitors from Germany, in English.  
+  
+2: use the domain name to indicate the language, and use URL parameters to indicate the region; e.g. `en.company.com/digitalcamera_list?region=nl`
+
+With this approach content owners can provide different language versions for different regions in the required language, where the source of the content is always provided on the source-language domain. The translation proxy can easily pick up all the source, while serving the visitors with the region and language-specific content.  
+  
+#####Different content in different workflow phases
+
+In the simplest translation proxy model once the initial translation of the website is published, all target-language queries go through the proxy, fetch the responses from the original site, and the proxy replaces them with the  stored translation as they travel back to the translated site. This is all simple, easy and swift. It works nicely, until new content is added on the original site. In this case the proxy doesn't have the translation, so it has nothing to replace the response with - so the original response is passed to the target site. This results in a mixed-language content on the translated site, and it is called source-language bleedthrough. For some sites it is not a problem at all, but others might be governed by strict policies that render it unacceptable.
+
+To avoid source-language bleedthrough, you have to maintain different content versions for different workflow phases. You can do so by using a Keep cache strategy, or a staging domain. The basic difference between the two approaches lies in how they treat changes to the **original** site.  
+  
+If you use Keep cache strategy, you practically create a snapshot of the translated site when the translation is ready, and you serve the translated sites from this snapshot. The queries from the translated sites go through the proxy, but they are directed to this snapshot instead of the original site - so even if new content is added to the original site, there's no source-language bleedthrough. Obviously, it is at the cost of the new information not reaching the translated site, at least until translation is ready and published, and the snapshot is updated.
+
+If you use a staging domain, newly added content is not published right away, only when the translation is fully completed. In this scenario all language versions of the page display the same information, and there's no source-language bleedthrough either. However, adding new content to the original site needs more planning and coordination.   
