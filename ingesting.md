@@ -262,7 +262,10 @@ You can create your own TMs in Easyling on the Dashboard, under Translation memo
 |[[https://github.com/easyling/public/wiki/img/create_TM.jpg|alt=Create translation memory]]|   
 
 The translation memory has no language restrictions, so it can handle as many languages as easyling offers, and it can be used in any project. Please note that by default no translation memory is created, so you have to create it manually, and assign to the project where you intend to use it. A translation memory can be assigned only by the person who created the memory (the owner), and only to projects where the translation memory owner is the project owner or has backup owner project role.  
-using a translation memory is optional, but it has clear advantages. Without a translation memory you can take advantage only of 102% matches, you can't import your own translation memories for use in the project. It is also useful when transferring from a staging site's project to a live site's project.
+
+Using a translation memory is optional, but it has clear advantages. Without a translation memory you can take advantage only of 102% matches, you can't import your own translation memories for use in the project. It is also useful when transferring from a staging site's project to a live site's project.  
+  
+
 
 ######Populate:
 Translation memory population is done with the populate button. After clicking Populate, all previously translated content from the project is pushed into the TM.
@@ -288,8 +291,9 @@ Easyling can use translation memories to aid in the pre-translation of the site.
 |-------------|
 |[[https://github.com/easyling/public/wiki/img/pre-translate.jpg|alt=Pre-translation]]|   
 
-During pre-translation, confidence level thresholds can be set for using the memory contents, as well as for automatically confirming these entries. Several memories can be assigned to a given project, and pre-translation will use all of them at once to draw translations from, however, only the default memory can be written to on the project.
-
+During pre-translation, confidence level thresholds can be set for using the memory contents, as well as for automatically confirming these entries. Several memories can be assigned to a given project, and pre-translation will use all of them at once to draw translations from, however, only the default memory can be written to on the project.  
+ 
+**IMPORTANT! Translation memories in Easyling use strict language coding, so please make sure to use the appropriate settings.** If you use a language without locale in your CAT, such a TMX will be imported with a generic language code (e.g. 'en-*' instead of 'en-GB' or 'en-US') and will not be applied in pre-translation. Pre-translation needs strict matching. To prevent this, please make sure to appy the appropriate language coding to your TM before importing into Easyling..  
 
 
 ### Layout issues (text expansion, RTL)

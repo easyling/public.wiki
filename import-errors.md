@@ -99,8 +99,22 @@ The reason for this error is usually a coding mismatch: all our XLIFF files are 
 ***The project does not have the target language 'LG'***
 
 **Fixing**:  
-Please make sure that you have the indicated language as target language in your project.  
-If you're trying to import an XLIFF that was originally exported from your current project, the reason might be that your CAT-tool truncated the language code. The supported format for easyling is *'language-LOCALE'*, using the standard 2-letter codes, like 'en-GB', 'en-US', 'fr-FR', etc. 
-You can fix this error by re-naming the XLIFF file to be imported, to reflect the proper language settings.  
-You can check the original XLIFF name from the **Export list** available under ***Content / Previous exports***  
+Please make sure that you have the indicated language as target language in your project.
+Please note that the supported format for Easyling is 'language-LOCALE', using the standard 2-letter codes, like 'en-GB', 'en-US', 'fr-FR', etc. 
+
+If you're trying to import an XLIFF that was originally exported from your current project, the reason might be that your CAT-tool truncated or corrupted the language code of the XLIFF, so it is now unrecognisable. 
+
+This error message can reflect any of the following issues:  
+***a) language code truncated in the file name***  
+You can fix this error by re-naming the XLIFF file to be imported, to reflect the proper language settings.
+You can check the original XLIFF name from the Export list available under Content / Previous exports
+
+***b) language code truncated within the XLIFF definition***  
+You can fix this error by opening the XLIFF in a text editor and adding the 2-letter locale code there. 
+
+***c) language code corrupted within the XLIFF definition***  
+In very rare cases a CAT tool might change the 2-letter locale code to a 3-digit code, like 'es-ES' to 'es-419'.
+You can fix this error by opening the XLIFF in a text editor, and changing the 3-digit code to the appropriate 2-letter locale code in the header section.
+
+After these corrections the XLIFF should import properly. 
  
