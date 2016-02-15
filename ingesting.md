@@ -265,7 +265,7 @@ The translation memory has no language restrictions, so it can handle as many la
 
 Using a translation memory is optional, but it has clear advantages. Without a translation memory you can take advantage only of 102% matches, you can't import your own translation memories for use in the project. It is also useful when transferring from a staging site's project to a live site's project.  
   
-
+Please note that the statistics you see after Discovery and Scan does not take into account translation memories attached to the project; they reflect the source wordcount - and will not change as you proceed with translation either.
 
 ######Populate:
 Translation memory population is done with the populate button. After clicking Populate, all previously translated content from the project is pushed into the TM.
