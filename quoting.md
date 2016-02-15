@@ -155,6 +155,8 @@ We cannot guarantee that the cookie extraction method works with all proprietary
 
 * Google Chrome DevTools guide: https://developer.chrome.com/devtools
 
+See details under [content behind secure login](content-behind-secure-login)
+
 ### E-commerce websites and regular expressions:
 
 On e-commerce websites, it is explicitly not advised to start an unlimited Discovery. In most cases, these websites and their product directories can get the crawler into an infinite loop due to filtering in paths or query parameters in the URL.
