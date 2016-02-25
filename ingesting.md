@@ -51,12 +51,15 @@ Pages with new content downloaded through the proxy will be ingested automatical
   
 How to set Scanning/Discovery to a single language on a multi-lingual site depends on how the different languages are handled by the website - and also on your available resources.
 
-If the languages are on different subdomains (like "**es.**example.com" and "**de.**example.com"), you can simply create the project for the subdomain corresponding the language you need as a source. 
+If the languages are on different subdomains (like "**es.**example.com" and "**de.**example.com"), you can simply create the project for the subdomain corresponding to the language you need as a source. 
 
 If they are on subpaths (such as "example.com/es" and "example.com/en"), you can use the Rule Editor in Easyling (the "gear" icon to the left of the search field on the Pages list) to include only the appropriate "**/lg**" path, and no other language paths will be considered.
 
 Alternatively, if you have a subscription to the **Google Translate API**, you can use its language detection feature to detect the language of each page visited, and instruct Easyling to process only those that match the source language of the project.   
-**Please note that Google Translate API is a paying service.**
+**Please note that Google Translate API is a paying service.**  
+  
+By default, Easyling discovers/scans all translatable content from the specified pages, regardless of their actual language. 
+
 
 ### Cache (Source, Target, Keep)
 

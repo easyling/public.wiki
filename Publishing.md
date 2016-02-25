@@ -54,6 +54,12 @@ Checking the cache status for individual pages from the Pages List:
 If the content owner uses WordPress, Easyling provides an option to install the Translation Proxy directly to the CMS. In this case no Translation Proxy fee will be charged by Easyling, but the foreign traffic shall be handled by the content owner’s infrastructure.    
 For more information see our [blog](https://www.easyling.com/blog/easyling-for-wordpress/) or [WordPress.org](https://wordpress.org/plugins/easyling-for-wp/screenshots/).  
   
+**How does it work?**  
+The content is scanned and extracted for translation by Easyling.  
+The translation itself can be done on Easyling's editor interface or in an external CAT tool. In the latter case the XLIFF has to be imported back to Easyling.  
+Once the translation is ready, the translated content is downloaded by the Easyling plugin to the WP server, and the translated site is served from this server. However, the translated content is not editable in WordPress, and the plugin doesn't allow for resource replacement either.
+
+  
 ### Different content versions
 Companies with global presence might need flexibility to tailor their publicly available content. They might want to offer different product ranges in different regions - and they might want to launch content in various languages at the same time. Easyling offers this flexibility.
 
