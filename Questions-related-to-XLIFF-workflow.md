@@ -1,8 +1,8 @@
-**Q: I have already imported the translation via XLIFF to a website, and I need to make some changes. I'd like to do it in my CAT, but I'm not sure how this is handled by Easyling.**
+> **Q: I have already imported the translation via XLIFF to a website, and I need to make some changes. I'd like to do it in my CAT, but I'm not sure how this is handled by Easyling.**
 
-**a) Will re-importing the updated XLIFF overwrite existing translations?**  
-**b) Will I be charged for importing unchanged segments as well?**  
-**c) Alternatively, if I do the update in the online editor, can I import the changes to my CAT?**
+> **a) Will re-importing the updated XLIFF overwrite existing translations?**  
+> **b) Will I be charged for importing unchanged segments as well?**  
+> **c) Alternatively, if I do the update in the online editor, can I import the changes to my CAT?**
 
 a) Re-importing an XLIFF will overwrite only the segments where the translation is different from the one that is already available.  
 b) If the translation is not changed (or import fails for some reason) for a segment, no writing operation is done on database - and as such, no charges will apply.  
