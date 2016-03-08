@@ -8,13 +8,12 @@
 # Easyling 3-phase workflow #
 
 ###[Section 1: Quoting, setting up projects](quoting)  
-- [[Project creation|quoting#project-creation]]
++ [[Project creation|quoting#project-creation]]
   + [[Advanced options|quoting#advanced-options-in-the-add-project-dialog]]  
       * [[Exclusion and inclusion rules|quoting#exclusion-and-inclusions-rules-on-project-creation]]  
       * [[Custom SRX file|quoting#provide-custom-srx-file]]  
   
-
-- [Discovery](quoting)
++ [Discovery](quoting)
   + [Statistics](quoting)  
   + [Unlimited discovery](quoting)
   + [Using sitemap for Discovery](quoting)
@@ -74,7 +73,6 @@
 + [[Cache maintenance|Publishing#cache-maintenance]]  
 + [[Easyling for Wordpress|Publishing#easyling-for-wordpress]]
 + [[Project maintenance|Project-maintenance]]
-
 
 ###[Menu overview](Menu-overview)
 
