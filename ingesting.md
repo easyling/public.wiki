@@ -55,6 +55,14 @@ If the languages are on different subdomains (like "**es.**example.com" and "**d
 
 If they are on subpaths (such as "example.com/es" and "example.com/en"), you can use the Rule Editor in Easyling (the "gear" icon to the left of the search field on the Pages list) to include only the appropriate "**/lg**" path, and no other language paths will be considered.
 
+In this case please follow these steps: 
+1. when you create your project, please add the specific URL (e.g. http://www.example.com/en/), and remove the checkmark from Run discovery automatically option. 
+This will list both the root and /en/ prefix in your Pages list. 
+2. apply the filter 'Include only selected' on the pages list, and select the prefix you need. 
+3. Run Discovery with these settings.
+
+Also, please make sure to specify all your filters before your first discovery, as pages can't be removed from the list.
+
 Alternatively, if you have a subscription to the **Google Translate API**, you can use its language detection feature to detect the language of each page visited, and instruct Easyling to process only those that match the source language of the project.   
 **Please note that Google Translate API is a paying service.**  
   
