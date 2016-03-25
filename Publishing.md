@@ -5,6 +5,7 @@
 + [[Cache maintenance|Publishing#cache-maintenance]]  
 + [[Easyling for Wordpress|Publishing#easyling-for-wordpress]]
 + [[Different content versions|Publishing#different-content-versions]]
++ [[Google Analytics and Easyling|Publishing#google-analytics-and-easyling]]
 
 ### Publishing, Domain names (CNAME)
 
@@ -83,3 +84,13 @@ To avoid source-language bleedthrough, you have to maintain different content ve
 If you use Keep cache strategy, you practically create a snapshot of the translated site when the translation is ready, and you serve the translated sites from this snapshot. The queries from the translated sites go through the proxy, but they are directed to this snapshot instead of the original site - so even if new content is added to the original site, there's no source-language bleedthrough. Obviously, it is at the cost of the new information not reaching the translated site, at least until translation is ready and published, and the snapshot is updated.
 
 If you use a staging domain, newly added content is not published right away, only when the translation is fully completed. In this scenario all language versions of the page display the same information, and there's no source-language bleedthrough either. However, adding new content to the original site needs more planning and coordination.   
+
+###Google Analytics and Easyling
+
+Google’s Analytics platform is a great tool for measuring site impact and coming up with new ways of improving your site. If your site is already using Analytics, you’ll be able to track both the original and the translated site with the same tracking code (in fact, this is already happening), but by default, Analytics will group the hits from both domains, original and translated, into the same view, and you’ll be unable to separate the impacts of both from one another. Fortunately, it is possible to set up Analytics to do just that for you!
+
+If you already have a tracking code on your site, you’re already pumping data into Analytics. That same tracking code is replicated onto the translated site when proxying the site. However, in its default setup, Google’s Analytics platform will collect all the visitor data under the same view, and only capture the page name the visitor is landing on, not the domain name under which the visitor is viewing the page, which means that a visit to the original site and the translated site will show up as two visits, but to the same page, meaning you can’t accurately judge the effect the translated site has on your impact.
+
+If you want to have a complete picture of your site’s visitors, including which domain they’re using to reach your site, you’ll have to set up a custom view in Analytics, and specify a filter to override the page attribute (properly called the Request URI in Analytics) to include the domain (hostname) as well. Once you do that, however, you won’t be able to go back to the old way (should you want to), so before setting up the filter, it’s good practice to clone the view and work on the clone.
+
+For a detailed setup guide click [here](https://www.easyling.com/blog/analytics-easyling-and-you/#more-865).
