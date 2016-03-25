@@ -78,6 +78,7 @@ After running a Scan and making sure everything is in order, it's the perfect ti
 |-------------|
 |[[https://github.com/easyling/public/wiki/img/build_source_cache.jpg|alt=Build source cache]]|  
   
+The primary purpose of the caches is to mask changes made to the original site until translation is ready to be published. You can enable caching on both the source and target side, and use the combination of the two. With caches you can create a pseudo staging server, and if you want to serve language- and/or region-specific content on your translated sites, you need caches as well.
  
 **Source cache** will take a snapshot of the site, and use that to serve any further requests.
 Source cache stores CSS and HTML. Easyling does not store images, form data, etc.
@@ -85,9 +86,15 @@ When a website owner removes images from a banner slideshow for example, even if
 
 Target and Keep cache:
 If you think of Source cache as input, then Target (formerly Binary) cache is the output - it's the translated page at the end of the translation process. The **Target cache**'s primary goal is to speed up the site.
-**Keep cache**'s primary goal is to prevent premature translations from appearing on the site in question - even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site.  
+**Keep cache** is a serving strategy of the target cache. Its primary goal is to prevent premature translations from appearing on the translated site: even if the source site changes unexpectedly, Easyling will keep serving the Target cache's contents, until the cache is cleared, maintaining the illusion of a fully translated site. 
+
+**IMPORTANT!** If you enable caches on your site, please don't forget to clear the appropriate cache(s) when you update your sites. Remember: the very purpose of the caches is to hide changes until you are ready to publish them.
   
-It is now possible to use several Source and Target caches, combined with Keep cache strategy, to serve fully translated content to target-language users, without compromising the freedom to add new content to the original site and the translation workflow. More information [here](https://github.com/easyling/public/wiki/multicache).
+It is now possible to use several Source and Target caches, combined with Keep cache strategy, to serve fully translated content to target-language users, without compromising the freedom to add new content to the original site and the translation workflow. You can find more information on using the multicache [here](https://github.com/easyling/public/wiki/multicache).
+
+It is also possible to exclude certain pages from caching by simply listing their URLs under the appropriate caches' exceptions.
+
+Also, if you use caching, you might experience problems with captcha. You can find more information [here](Captcha-doesn't-work-on-the-translated-site). 
 
 
 ##Translation  
