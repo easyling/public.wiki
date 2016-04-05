@@ -85,6 +85,14 @@ If you use Keep cache strategy, you practically create a snapshot of the transla
 
 If you use a staging domain, newly added content is not published right away, only when the translation is fully completed. In this scenario all language versions of the page display the same information, and there's no source-language bleedthrough either. However, adding new content to the original site needs more planning and coordination.   
 
+You might want to set up a workflow where you publish your initial translation, and then do a monthly check for new content. You also would like to use in-context translation and fine-tuning, and would like to avoid source language bleedthrough. In this scenario, these are the steps to follow:  
+1. create the initial snapshot and store it in your cache (e.g. 5Apr16)   
+2. make a full translation, publish it, and use your initial cache (5Apr16) to serve the published site + live test mode   
+3. run a new scan for new content and store it in your second cache (e.g. 5May16), and enable it for preview, highlight and all other modes   
+4. when translation is ready, enable the new cache (5May) for the live site + live testing mode   
+5. run a new scan and store content in your original cache (5Apr16), and enable it for preview, highlight and all other modes   
+**Important!** If you use a Target cache as well to speed up serving of the translated site, please don't forget to clear its content as well every time you update your source cache.
+
 ###Google Analytics and Easyling
 
 Google’s Analytics platform is a great tool for measuring site impact and coming up with new ways of improving your site. If your site is already using Analytics, you’ll be able to track both the original and the translated site with the same tracking code (in fact, this is already happening), but by default, Analytics will group the hits from both domains, original and translated, into the same view, and you’ll be unable to separate the impacts of both from one another. Fortunately, it is possible to set up Analytics to do just that for you!
