@@ -3,7 +3,7 @@ Easyling offers a white label version that can be customized with your corporate
 >Note: This article will use variable values, that will change for everyone. These variables are written here
 >in the UNIX style of ${VARIABLE_NAME}. When providing us information, simply replace the entire construct
 >(not just the name itself) with the data in mind.
->There is also "global" variable to keep in mind: ${APP_DOMAIN} refers to the domain chosen in point #2 to
+>There is also "global" variable to keep in mind: ${APP_DOMAIN} refers to the domain chosen in point #3 to
 >serve Easyling on.
 
 1. A €200 EUR topup / month (recurring): Easyling under your own brand name is special service, offered to customers who cater not only to one or two clients, but put their weight behind the punch and open up whole new markets with our proxy solution. 
