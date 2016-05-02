@@ -106,4 +106,4 @@
 
 [Captcha doesn't work on the translated site](Captcha-doesn't-work-on-the-translated-site)
 
-[I have issues with my WPEngine-hosted site. Why?](I-have-issues-with-my-WPEngine-hosted-site.-Why
+[I have issues with my WPEngine-hosted site. Why?](I-have-issues-with-my-WPEngine-hosted-site.-Why)
